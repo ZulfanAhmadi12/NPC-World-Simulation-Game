@@ -19,6 +19,7 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 | Q19 | Confirm the shipwreck crew (main cast, names, faiths, supporting crew) | Yes; review after the island geography, since places shape roles | [Lore Bible §5b](../02_Lore_Bible.md), decision D32 |
 | Q20 | Confirm the island (places, the Tower, the Underneath, the Ship Graveyard, working names, late autumn wreck). Still rough: polish first | Yes, after polishing; confirm together with the crew (Q19) | [Lore Bible §5c](../02_Lore_Bible.md), decisions D33, D34 |
 | Q22 | Confirm the monsters and the God's Flesh (option A), and design the island monsters: what they look like and how often they arrive | Yes; keep them rare. Design after the island is polished | [Lore Bible §5d](../02_Lore_Bible.md), decision D37 |
+| Q23 | **When did the Land of Monsters form?** | Generations ago: old enough that the empty coast is normal and half-legend, recent enough that the Empire still remembers or hides the crime | [Lore Bible §5d](../02_Lore_Bible.md), decisions D37, D38 |
 
 ## AI and technical
 | ID | Question | Recommendation | Source |

@@ -17,7 +17,7 @@
 ## In progress
 - Visual style: new shortlist rank 1 [PROPOSAL] "grounded atmospheric 3D" (D23), to be confirmed by a look test in the vertical slice
 - Lore bible: [PROPOSAL] the player is the First Questioner (§4c, D30), waiting for confirmation (Q18)
-- Lore bible: [PROPOSAL] monsters and the God's Flesh (§5d, D37), waiting for confirmation (Q22)
+- Lore bible: [PROPOSAL] monsters and the God's Flesh (§5d, D37) and why the mainland never reaches the island (D38), waiting for confirmation (Q22, Q23)
 - Lore bible: core lore decided 2026-12-11 (sealer = the god's own worshippers 🔒 L6; amnesia D21; god of the sea D22; it demanded too much D24; the worshippers split D25; the First Questioner D26, D27; the horrendous truth D28; the ancient story D29; tone, third god and motive confirmed D2, D1a, D15; the name erased by the sealing priests D31)
 
 ## Next actions

@@ -265,6 +265,17 @@ Owner's idea, 2026-12-11, with option A (D37, proposed; open question Q22). Insp
 - The nearest mainland coast is the **Land of Monsters**. Escaping the island lands the believers there, so they must **escape the Land of Monsters too**: a clear goal for the next major version.
 - The Empire, the sect, and the Land of Monsters are next-version content (open question Q21).
 
+### Why the mainland never reaches the island [PROPOSAL]
+Two overlapping layers (D38, proposed): **nothing comes back from the island, and nothing sets out toward it.**
+
+| Layer | Since when | Why no one reaches the island (or knows about it) |
+|---|---|---|
+| **1. None return** (section 5c) | Since the seal was completed | Ships *do* arrive, drawn by the god's hunger, but the Sea Warden lets none leave. No survivor ever sails home to tell, so the island never gets onto a map, only into sailors' legends of vanished ships |
+| **2. The facing coast is dead** | Since the Land of Monsters formed | The mainland coast nearest the island is ruined and abandoned: no harbors, fishing villages, or traders sail from there. Only ships blown off course still come, like the survivors' longship (scope §1b) |
+
+- **When did the Land of Monsters form?** Open question Q23. Recommended: **generations ago**, so the empty coast is normal and half-legend to the mainland, while the Empire still remembers or hides its sect's crime.
+- Every item in the Ship Graveyard belongs to someone who never made it home. The believers who escape carry the **first news of the island** the mainland will ever get.
+
 ### What we avoid
 - **Copyright (Attack on Titan):** no empire *deliberately sending* monsters to an island as a weapon or punishment; no "the monsters are transformed humans" as the big twist; no island people walled in by an ethnic conflict.
 - **Real faiths:** the sect is a **secret sect inside the Empire**, not the Church of the One.

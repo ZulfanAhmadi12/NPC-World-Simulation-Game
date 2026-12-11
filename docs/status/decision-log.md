@@ -45,6 +45,7 @@
 | D35 | **Ward stone positions:** Moor Ring (3 × 5%), Bog Stone (10%), Cliff Stone (10%), Settlement Stone (15%), Wood Stone (15%), Crown Stone on the Tower (25%), Sea Warden last 10%; start area outside every null zone | Proposed | 2026-12-11 | [Lore Bible §5c](../02_Lore_Bible.md) | |
 | D36 | **Consistency system:** a consistency check on every recorded change, a "Consistency watch" list in open-questions.md, and glossary sections refined in dependency order (Island Lore → God Mechanics → Game Design → Story and World → AI and Technical) | ✅ | 2026-12-11 | [AGENTS.md](../../AGENTS.md) | |
 | D37 | **Monsters and the God's Flesh (option A):** fleeing supporters carried a piece of the god's body off the island before the seal was complete; a secret sect in an Empire used it to make an army, turning a coastal region into the Land of Monsters; the monsters carry the god's hunger and wash up on the island (no one sends them); rare non-agent entities on the island, distinct from guardians; the Land of Monsters is the next major version's first goal | Proposed | 2026-12-11 | [Lore Bible §5d](../02_Lore_Bible.md) | |
+| D38 | **Why the mainland never reaches the island:** (1) none return, because the Sea Warden lets no ship leave; (2) the facing mainland coast is the abandoned Land of Monsters, so no one sets out from there. Only ships blown off course still arrive | Proposed | 2026-12-11 | [Lore Bible §5d](../02_Lore_Bible.md) | |
 
 ## Lore Decisions (🔒 fixed truths)
 | ID | Fixed truth | Status | Date | Source |
