@@ -272,6 +272,8 @@ Design rule for L1: NPCs should **grow and change**, not become *optimal*. A per
 
 ### S5. Non-Agent Entities (World Objects and Ecology)
 No LLM. Simple, rule-based, and cheap.
+
+*Note 2026-12-11 (fixes Consistency watch C4):* the examples in this table are **generic** and fit the mainland. The **island** has no large game (except the guardian beast), no farm animals, and no crops at the start; its ecology is in [Lore Bible §5c](02_Lore_Bible.md) (proposed, D39). The behaviors in the table (deplete, regrow, populations that can go extinct) still apply.
 | Type | Examples | Behavior |
 |---|---|---|
 | Resources | Trees, stone, ore, herbs, water | Deplete when harvested, regrow over time (trees regrow, ore does not or does slowly) |

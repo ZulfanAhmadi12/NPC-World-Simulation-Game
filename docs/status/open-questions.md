@@ -8,7 +8,7 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 
 | ID | Clash | Where | Suggested fix |
 |---|---|---|---|
-| C4 | Scope S5 lists deer, boar, wolves, wheat, and farm animals as example non-agent entities. The island has no large game and no farming at the start ([Lore Bible §5c](../02_Lore_Bible.md), D39 proposed). S5 is body text, so it outranks the D39 proposal | [Scope S5](../00_Scope_Draft.md) | Add a note that S5's examples are generic (mainland); the island's ecology is in Lore Bible §5c |
+| — | None open. (C1–C4 fixed 2026-12-11) | — | — |
 
 ## Lore and story
 | ID | Question | Recommendation | Source |
