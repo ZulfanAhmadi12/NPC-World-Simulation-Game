@@ -143,9 +143,10 @@ About 4 NPCs with full agents and **personal stories only** (no authored arc): t
 ---
 
 ## 5c. The Island [PROPOSAL]
-Drafted 2026-12-11 (D33 and D34, proposed; open question Q20). **Still rough: to be polished.** A cold, windy island in a North Atlantic style: black sand, moor and peat, bird cliffs, fog. About **a day's walk around**: small enough to build by hand, big enough that going further means taking risks.
+Drafted 2026-12-11 (D33, D34, and polish D39; proposed; open question Q20). **Being polished.** A cold, windy island in a North Atlantic style: black sand, moor and peat, bird cliffs, fog. About **a day's walk around**: small enough to build by hand, big enough that going further means taking risks.
 
 - **Season of the wreck:** late autumn, so winter arrives in Acts 1–2. Cold and hunger create prayer.
+- **Food is scarce and fragile:** seals on the skerry, fish near the shore, seabirds and eggs at the cliffs, hares on the moor. There is **no large game** except the guardian beast. Animal populations can shrink if over-hunted (ecological spawning, scope S5).
 - **Place names are working names.** The survivors may name places themselves in play (for example, the Northmen and the monk naming the same cliff differently).
 
 ```
@@ -155,7 +156,7 @@ Drafted 2026-12-11 (D33 and D34, proposed; open question Q20). **Still rough: to
        ~   [Moor + stone ring]        [Old Wood: tall trees]
        ~        (Hermit's hut)   [Bog]      (guardian beast)
         ~~          \                    /
-          ~~~~ [Wreck Shore: black sand bay] ~~~~
+          ~~~~ [Wreck Shore: black sand bay] ~~~~  (the Skerry)
   [Ship Graveyard: reefs + wrecks]
      ~ ~ ~ outer reefs and fog: the Sea Warden's waters ~ ~ ~
      (below everything: the Underneath, down to the Deep)
@@ -169,10 +170,12 @@ Drafted 2026-12-11 (D33 and D34, proposed; open question Q20). **Still rough: to
 | 4 | **The Old Wood** | A sheltered valley with the island's **only tall trees** | **Timber for a seaworthy ship** | A ward stone and the **guardian beast** protect it, so escape *requires* breaking the seal (🔒 L5) | 2–4 |
 | 5 | **The Bird Cliffs** | High sea cliffs with seabird colonies; a rock the ancients drowned people from | Eggs and birds in season; dangerous climbs | Site of beat 1, **the Drowning** (section 4b); inscriptions and old bones | 2–3 |
 | 6 | **The Ruined Settlement** | Turf-walled houses, a collapsed temple hall, graves: the **ancient worshippers' home** | Shelter, old tools; warded and feared | Most inscriptions are here: the sealers' warnings (beat 7) | 2–3 |
-| 7 | **The Sea Cave** ("the blessed hall") | Under the cliffs, reachable **only at low tide** | None; deadly at high tide | Beats 4 and 6: **the truth** (D28) and **the sealing**. The god's presence is strongest here | 3 |
+| 7 | **The Sea Cave** ("the blessed hall") | Under the cliffs, reachable **only at low tide** | None; deadly at high tide | Beats 4 and 6: **the truth** (D28) and **the sealing**. The god's presence is **felt** most strongly here, though it **cannot act** here: this is where it is bound | 3 |
 | 8 | **The Watch** | The island's highest hill, crowned by **the Tower** (see below), with the **crown stone** at its top | View of the whole island; signal fires | The last and strongest ward stone; visible from the Wreck Shore on the first day | 1 (seen), 3–4 (reached) |
 | 9 | **The Warden's Waters** | A ring of reefs, fog, and storms around the island | Fishing near the shore only | **The Sea Warden**, the outermost layer of the seal: the final barrier | 4 |
-| 10 | **The Ship Graveyard** | A reef coast and tidal caves where wrecks of many ages lie | Wreck goods (see below); reachable at low tide only, in rough, cold water | Ships come in, none leave: a timeline of the outside world | 2–4 |
+| 10 | **The Ship Graveyard** | A reef coast and tidal caves where wrecks of many ages lie | Wreck goods (see below); reachable at low tide only, in rough, cold water | Ships come in, none leave; **monsters wash up here too**, carried by the same currents (section 5d): a timeline of the outside world | 2–4 |
+| 11 | **The Skerry** | A small rocky islet just off the Wreck Shore, with a colony of seals (the animals) | Seal meat, **fat for lamp oil**, skins for winter | Reachable by a short, risky row or at the lowest tides; outside every null zone | 1–2 |
+| 12 | **The Springs** | A stream from the Watch down through the Old Wood to the Wreck Shore, plus a cold spring in the Ruined Settlement (the ancients' well) | **Fresh water**: the stream is safe; the well is better water in a feared place | The well is a natural temptation into the ruins | 1–2 |
 
 **How the map drives the game:**
 - **Escape needs three places:** timber from the Old Wood, iron from the Bog, and a way past the Warden's Waters. Each one weakens the seal or wakes danger, so survival breaks the seal (🔒 L5) without a script.
@@ -221,6 +224,8 @@ The physical size stays about a day's walk around. The *felt* size comes from:
 - **The god's fog of war:** the player **cannot see inside null zones**. Most of the island is hidden at the start; each fallen stone reveals more.
 - **Tides and seasons change the map:** paths open at low tide, the bog freezes in winter, storms close the cliffs.
 - **Trips become expeditions:** NPCs need food, light, and shelter to go far.
+- **Travel times** (first draft): Wreck Shore → Moor, half a day; Wreck Shore → Old Wood or Ruined Settlement, about one day; anywhere → the Watch, a hard day's climb. **A trip of a day or more needs a camp, food, and fire.**
+- **Tides follow the moon.** Normal low tides (twice a day) open the Sea Cave. Only the **lowest tides of the month**, at new and full moon, open the way to **the Deep**. The deepest truth can be reached only a few days each month: a natural story clock.
 - **Fog and sightlines:** you always *see* the Tower, never the way to it.
 
 ### Why so many ships wreck here [PROPOSAL]
@@ -251,7 +256,7 @@ Owner's idea, 2026-12-11, with option A (D37, proposed; open question Q22). Insp
 - **While the seal was being made** (section 4b, beats 5–7), some of the god's scattered **supporters fled the island**, carrying a sacred piece of the god's body: **the God's Flesh**. They escaped *before* the seal was complete, so "ships come in, none leave" (section 5c) was not yet true.
 - Centuries later, a **secret sect inside an Empire** on the mainland found the God's Flesh and used it in experiments to create an army.
 - The experiments worked, at a terrible cost: a whole **coastal region of the Empire became a Land of Monsters**.
-- **The monsters carry the god's hunger.** The same hunger that pulls ships to the island (section 5c) **pulls them home**, so sometimes they wash up on the island's coasts. **No one sends them.**
+- **The monsters carry the god's hunger.** The same hunger that pulls ships to the island (section 5c) **pulls them home**, so sometimes they wash up on the island's coasts, mostly on the **Ship Graveyard** reefs, where the same currents bring the wrecks (section 5c). **No one sends them.**
 - 🔒 L3 still holds: the god does not interfere outside the island. The sect uses the flesh; the god does nothing there.
 
 ### On the island (MVP)

@@ -73,6 +73,9 @@
 | **Miracle** | An intervention with a visible physical effect (healing, a storm) |
 | **Possession / Incarnation** | The god directly controls an animal or human for a limited time. Late game, very expensive |
 | **Null zone** | An area near an intact ward stone where the god cannot intervene |
+| **Foresight** | [PROPOSAL] The god's sense of what is coming: weather, storms, seasons, tides. Lets the player plan ahead |
+| **Scheduled intervention** | [PROPOSAL] An intervention the player queues ahead of time; it costs Faith Points when it fires |
+| **Settlement overview** | [PROPOSAL] A UI view of the survivors' shared stocks and needs (food days, fuel, water, shelter, warmth, health, morale) |
 
 ---
 
@@ -90,6 +93,8 @@
 | **The Underneath** | [PROPOSAL] The underground of the island in four layers: upper caves, the priests' catacombs, tidal passages, and the Deep |
 | **The Deep** | [PROPOSAL] The lowest layer of the Underneath, under the Tower's roots, where the god is bound |
 | **Ship Graveyard** | [PROPOSAL] The reef coast and tidal caves where wrecks of many ages lie. Source of wreck goods |
+| **Spring tide** | [PROPOSAL] The lowest tides of the month, at new and full moon. Only then is the way to the Deep open. (Not the season spring.) |
+| **Skerry** | A small rocky islet. The Skerry lies off the Wreck Shore; seals (the animals) live there. Not related to the Seal (the god's prison) |
 | **Fog of war (god's)** | [PROPOSAL] The player cannot see inside null zones; the visible island grows as ward stones fall |
 | **Working name** | A place name used by the docs until play gives it a real one. The survivors may name places themselves |
 | **Guardian** | A bound creature or spirit that wakes when the seal is disturbed |

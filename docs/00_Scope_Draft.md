@@ -104,6 +104,26 @@ NPCs remember, interpret, gossip ──► belief grows/shrinks/splits ──►
 
 **✅ Decided (D4):** The god communicates **only through ambiguous signs and dreams** (later also possession; see S3b). NPCs misreading a sign creates drama, and it is a natural fit for LLM agents.
 
+**[PROPOSAL] Survival, settlement, and planning** (owner's idea, 2026-12-11; D40, proposed; open question Q24)
+
+*NPCs build their own settlement.* The planning layer decides what to build from real needs; the rule-based layer does the work. Everything uses island materials (driftwood, turf, stone, peat, a little timber).
+
+| Stage | Examples | Driven by |
+|---|---|---|
+| **Survive** (Act 1) | Fire pit, driftwood lean-tos, the upturned wreck hull as a shelter, a salvage pile | Cold, rain, the first night |
+| **Settle** (Acts 1–2) | Turf-and-stone house, peat stack, fish-drying racks, smokehouse, storage pit | Winter coming, food spoiling |
+| **Escape works** (Acts 2–4) | Bloomery to smelt bog iron, boat shed by the Old Wood stream, rope and sail work | The plan to leave |
+| **Faith** (any act) | A cairn, altar, or shrine where offerings are made. **Where it is built, and by whom, is the NPCs' choice** | Belief, gratitude, fear |
+
+*Where* they settle is also emergent: the Wreck Shore, the upper caves, the Springs, or the tempting Ruined Settlement ([Lore Bible §5c](02_Lore_Bible.md)).
+
+*The player plans to help, without giving orders* (the god cannot speak directly, D4):
+- **Foresight:** as a sea god, the player senses what is coming: weather, storms, the first snow, spring tides (for example, "storm in 2 days, food for 5").
+- **Scheduled interventions:** the player queues interventions ahead (a dream tonight pointing to the Springs, calm sea tomorrow for fishing, seals led closer to the Skerry). Each costs Faith Points when it fires.
+- **Plans can fail:** NPCs may misread the sign. That is part of the drama.
+
+*Phase 0.5 fit:* needs, stocks, and buildings run as text and on the debug map. "Can LLM agents plan a shelter before winter?" is useful feasibility data.
+
 ---
 
 ## 3. Scope Areas
@@ -296,6 +316,9 @@ For MVP-01: **placeholder or debug visuals only.** Art style should not block th
 - God camera: zoom from world view down to an individual NPC.
 - **NPC inspector:** see an NPC's thoughts, memories, relationships, goals, and prayers. This is your main window into the agent AI, so it is a core feature.
 - Prayer feed: incoming prayers and offerings as a feed or notifications.
+- **[PROPOSAL] Settlement overview** (D40): shared stocks and needs at a glance: days of food left, fuel, water, shelter, warmth, health, morale.
+- **[PROPOSAL] The god sees more of those who believe** (D40): believers' thoughts and fears are open to the god; non-believers show only outward needs (hunger, cold, wounds); nothing is visible inside null zones. *If adopted, this limits the NPC inspector above for non-believers* (open question Q24).
+- **[PROPOSAL] Foresight panel and intervention queue** (D40): coming weather, seasons, and tides; interventions scheduled ahead.
 - God's Shop UI.
 - Chronicle or history log: an auto-written "holy book" of what happened (LLM-generated).
 - Time controls: pause, 1x, fast forward.

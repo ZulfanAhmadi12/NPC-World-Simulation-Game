@@ -8,16 +8,17 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 
 | ID | Clash | Where | Suggested fix |
 |---|---|---|---|
-| — | None open. (C1–C3 fixed 2026-12-11) | — | — |
+| C4 | Scope S5 lists deer, boar, wolves, wheat, and farm animals as example non-agent entities. The island has no large game and no farming at the start ([Lore Bible §5c](../02_Lore_Bible.md), D39 proposed). S5 is body text, so it outranks the D39 proposal | [Scope S5](../00_Scope_Draft.md) | Add a note that S5's examples are generic (mainland); the island's ecology is in Lore Bible §5c |
 
 ## Lore and story
 | ID | Question | Recommendation | Source |
 |---|---|---|---|
 | Q18 | Confirm the player's identity: the player is the First Questioner's soul inside the god, and the player's choices decide whether the god becomes evil | Yes | [Lore Bible §4c](../02_Lore_Bible.md), decision D30 |
 | Q19 | Confirm the shipwreck crew (main cast, names, faiths, supporting crew) | Yes; review after the island geography, since places shape roles | [Lore Bible §5b](../02_Lore_Bible.md), decision D32 |
-| Q20 | Confirm the island (places, the Tower, the Underneath, the Ship Graveyard, working names, late autumn wreck). Still rough: polish first | Yes, after polishing; confirm together with the crew (Q19) | [Lore Bible §5c](../02_Lore_Bible.md), decisions D33, D34 |
+| Q20 | Confirm the island (places, the Tower, the Underneath, the Ship Graveyard, working names, late autumn wreck). Still rough: polish first | Yes, after polishing; confirm together with the crew (Q19) | [Lore Bible §5c](../02_Lore_Bible.md), decisions D33, D34, D35, D39 |
 | Q22 | Confirm the monsters and the God's Flesh (option A), and design the island monsters: what they look like and how often they arrive | Yes; keep them rare. Design after the island is polished | [Lore Bible §5d](../02_Lore_Bible.md), decision D37 |
 | Q23 | **When did the Land of Monsters form?** | Generations ago: old enough that the empty coast is normal and half-legend, recent enough that the Empire still remembers or hides the crime | [Lore Bible §5d](../02_Lore_Bible.md), decisions D37, D38 |
+| Q24 | Confirm survival, settlement, and planning (D40), including **"the god sees more of those who believe"**, which limits the NPC inspector for non-believers | Yes: it makes each new believer someone the player can finally understand | [Scope §2, S7](../00_Scope_Draft.md), decision D40 |
 
 ## AI and technical
 | ID | Question | Recommendation | Source |
