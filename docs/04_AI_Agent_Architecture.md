@@ -2,7 +2,7 @@
 
 > Companion to [00_Scope_Draft.md](00_Scope_Draft.md), sections S4 and S4b. Problem statement agreed 2026-12-11 (decision D42).
 > **Status:** design level, **stack-agnostic** (no code, schemas, or class names until the stack question Q9 is decided).
-> Written and reviewed **one section at a time**. Sections 1–2 are decided; sections 3–4 are placeholders.
+> Written and reviewed **one section at a time**. Sections 1–3 are decided; section 4 is a placeholder.
 > Markers: ✅ decided · [PROPOSAL] · [DECIDE] · 🔒 fixed truth (see the [glossary](03_Glossary.md)).
 
 **Problem statement.** Scope S4 outlines four agent layers, local and cloud routing, and one LLM gateway. It does not yet define how memories are stored and recalled, how the god's signs reach an agent, how agents stay inside the lore while hidden truths are kept from them, how the Story Director nudges, how asynchronous LLM thinking fits a deterministic simulation, or how the VRAM and cost budgets are enforced. This document defines those parts, plus feasibility experiments that answer [scope §6](00_Scope_Draft.md) questions 1–5, so Phase 0.5 can be planned.
@@ -157,8 +157,90 @@ Prices: Anthropic API price list, cached 2026-11-03; verify before deciding. Thi
 
 ---
 
-## 3. The Story Director
-*To be drafted.* Will cover: watching the simulation, story beats with preconditions (scope S3), nudges (events, goals, encounters) that never force a choice, the release of discoverable and hidden truths (1.4), and the memory fragments (Lore Bible D28, D30).
+## 3. The Story Director ✅
+Decided 2026-12-11 (D48). Builds on scope S3 (soft beats), [Lore Bible §5](02_Lore_Bible.md) (act structure, still [PROPOSAL]) and §3 (Faith × Seal, still [PROPOSAL]), and sections 1–2 of this document. If those lore proposals change, this section follows them.
+
+### 3.1 Role and hard limits
+The Story Director makes sure the authored skeleton (acts, beats, fixed truths, endings) happens, while the agents decide **how, when, and by whom**.
+
+| The Director may | The Director may never |
+|---|---|
+| Watch the simulation and the player's actions | **Force an NPC's choice**, or edit an NPC's memories, beliefs, or relationships (AGENTS.md: free will) |
+| Create **natural world events** (3.4) | **Speak for the god** or use God's Shop powers: interventions are the player's alone (D4) |
+| **Suggest** a goal to an agent, which the agent may refuse | Contradict a 🔒 fixed truth or a ✅ decision |
+| Release a **discoverable truth** through a world event (1.4) | Reveal a hidden truth early (3.5); **never reveal D30 to any NPC** (D43) |
+| Choose the timing of the player's **memory fragments** within the allowed window (3.5) | Choose the ending: endings come from what the player and the NPCs did |
+
+### 3.2 Story beats
+A beat is an authored story event with flexible execution (glossary). Each beat is written by hand and has:
+
+| Field | Meaning | Example: "The First Prayer" (Act 1) |
+|---|---|---|
+| **Act** and **order** | Where it belongs; which beats must come first | Act 1; after the wreck |
+| **Preconditions** | World and character state needed | First night on the island; someone is afraid and has no faith that answers them |
+| **Role, not person** | The kind of NPC who should carry it, with a ranked list of candidates | "A person no god ever listened to": Signy first, then the captive child, then any NPC with no faith |
+| **Nudges** | Which natural events may help (3.4) | A cold, stormy night; the wreck groans; a sound from the sea |
+| **Goal suggestion** | A desire offered to the candidate's planning | "Ask whoever is listening for help" |
+| **Success** | When the beat counts as done | Any NPC prays to the unknown god |
+| **Truth release** | Which discoverable truth it may unlock, if any | None |
+| **Timeout and fallback** | What happens if it does not happen in time | After 2 nights: the next candidate; after 4: a softer version (a prayer said in a dream) |
+
+- **Roles, not persons:** if a key NPC dies or refuses, the next candidate carries the beat. The story never depends on one NPC staying alive.
+- **No dead ends:** every beat has a timeout and a fallback, so the story cannot get stuck.
+- How many beats per act: start with Act 1, about 5 beats (3.8, D48).
+
+### 3.3 When it runs
+| Check | Uses an LLM? | How often |
+|---|---|---|
+| **Beat watch:** are any beat preconditions met? Did a beat succeed or time out? | No (rules) | Every in-game hour |
+| **Director decision:** which nudges to use, which goal to suggest, when to release a truth | Yes, the strong cloud model (D44) | About once per in-game day, plus on major events (a death, a toppled ward stone) |
+| **Offline or over budget** | No | Rule-based defaults: the next candidate, the standard nudge, the timeout (D44 fallback "hold the beat") |
+
+The Director's output is **structured** (1.7): it picks only from the legal nudges in 3.4 and the beats' own fields. Every decision is logged for record and replay (1.6). Its chronicle text goes through the lore guard (1.4).
+
+### 3.4 The nudge toolbox
+**Allowed natural world events** (all must follow the world's rules and the island's ecology, Lore Bible §5c):
+
+| Nudge | Example |
+|---|---|
+| **Weather and sea** | A storm, fog, a calm day, a spring tide that opens a path |
+| **Things washing up or being found** | Driftwood, a wreck piece, a sealed chest from the Ship Graveyard |
+| **Animals** | Seals on the beach (food), a raven that keeps returning, tracks near a cave |
+| **Placing a discovery on a path** | An inscription uncovered by a landslide where someone already walks |
+| **Seal effects** | A guardian stirs when the seal weakens (follows the seal, never at random) |
+| **Encounters** | Two NPCs' work takes them to the same place |
+| **Goal suggestion** | A desire offered to one agent's planning; the agent weighs it like any other goal and may refuse |
+
+- **Natural, not divine:** the Director never uses God's Shop powers. The NPCs may still *interpret* a Director storm as the god's sign; that is allowed and is part of the drama (D4).
+- **Fair to the player:** the Director plans weather and tides **ahead**, so the god's foresight (D40, proposed) can show them. It never takes an action the player could have taken instead.
+
+### 3.5 Releasing truths
+The Director gates the truth tiers from section 1.4 by **Seal Integrity** and **act**.
+
+| Truth | Tier | Earliest release | How it is released |
+|---|---|---|---|
+| The island, the Tower, the wrecks | Open | Start | Already known or seen |
+| Inscriptions' meanings (Oswin deciphers them slowly, D41) | Discoverable | Act 2 | A discovery event; then Oswin's own work |
+| The Hermit's story | Discoverable | Act 2 | An encounter; the Hermit tells it his own (unreliable) way |
+| The relics of the god's supporters (D27) | Discoverable | Act 2–3 | A discovery event, usually near Bersi (the Shadow) |
+| **The horrendous truth (D28)** | Hidden → discoverable | **Act 3** only | An authored event (for example, the sea cave); never before |
+| The ancient story in full (D29) | Hidden → partly discoverable | Act 3 | Inscriptions and memory fragments, out of order |
+| **The player's identity (D30)** | **Hidden, player only** | The **last memory fragment** | Never released to any NPC (D43) |
+
+**Memory fragments (to the player):** the fragments follow an **authored order** (Lore Bible §4b beats, mixed with memories of the drowned, D28). Each fragment has a Seal Integrity threshold (D21). The Director only chooses the **moment** within that window, for example a quiet night after a hard day.
+
+### 3.6 Pacing
+- The Director tracks a simple **tension level** from the simulation: hunger, injuries, deaths, threats, conflicts.
+- It **alternates** hard and quiet periods, as storytellers in games like RimWorld do: after a disaster, a calmer stretch; after a long calm, a new pressure.
+- It never piles disasters on a group that is already collapsing; it gives the survivors (and the player) room to recover.
+- If the player does little, the story still moves: the survivors have their own needs, and beats have timeouts.
+
+### 3.7 After the campaign
+After an ending, the world continues in **sandbox mode** (✅ scope S3). The Director stops running authored beats and only keeps pacing and personal stories going.
+
+### 3.8 Open points
+- ✅ Start with **Act 1 only, about 5 beats**, for the story prototype (Phase 2) (D48). Later acts follow once Lore Bible §3 and §5 are decided.
+- The act thresholds depend on Lore Bible §3 and §5, which are still [PROPOSAL].
 
 ---
 

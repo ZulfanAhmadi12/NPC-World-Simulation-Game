@@ -124,7 +124,7 @@
 | **Planning** | The agent deciding its goals and schedule (e.g., once per in-game day) |
 | **Self-improvement, L1 (in-world)** | NPCs learn and change at runtime through memory and reflection. They grow; they do not become "optimal" |
 | **Self-improvement, L2 (system)** | The developer's offline process for improving prompts, workflows, and the local model using evaluators |
-| **Story Director** | An AI system that watches the simulation and steers the main storyline: it triggers beats, gives goals to the main cast, and adapts when things go off-plan |
+| **Story Director** | An AI system that watches the simulation and steers the main storyline: it triggers beats, **suggests** goals that agents may refuse, and adapts when things go off-plan. It never forces a choice or uses the god's powers (doc 04, §3) |
 | **Utility AI / GOAP / Behavior tree** | Cheap, non-LLM methods for moment-to-moment actions (walk, eat, work, flee) |
 | **Mind LOD (level of detail)** | Giving full LLM thinking only to NPCs that currently matter; others use cheaper logic |
 | **Tick** | One step of the simulation update |
@@ -137,6 +137,10 @@
 | **Truth tier** | How an agent may know a piece of lore: **open** (anyone can know), **discoverable** (released only by a world event), **hidden** (never stated by any agent) (doc 04, §1.4) |
 | **Lore guard** | The check on story-relevant LLM outputs: no leaked hidden or unlearned truths, no contradiction of 🔒/✅ in narration. NPCs may still hold wrong beliefs (doc 04, §1.4) |
 | **Action vocabulary** | The fixed list of actions an LLM output may choose from (gather, build, pray, offer, talk, explore, rest, flee, …) (doc 04, §1.7) |
+| **Nudge** | A legal Story Director action: a natural world event or a goal suggestion that makes a beat more likely without forcing anyone (doc 04, §3.4) |
+| **Goal suggestion** | A desire the Story Director offers to one agent's planning. The agent weighs it like any other goal and may refuse (doc 04, §3.4) |
+| **Beat fallback** | What happens when a story beat does not happen in time: the next candidate NPC, or a softer version of the beat (doc 04, §3.2) |
+| **Tension level** | The Story Director's measure of pressure on the survivors (hunger, injuries, deaths, threats), used to alternate hard and quiet periods (doc 04, §3.6) |
 | **Route table** | The configuration that tells the LLM gateway which backend and model handle each task type, and what to fall back to (doc 04, §2.2) |
 | **Prompt caching** | Reusing the unchanging start of a prompt (rules, lore, identity card) across calls, so they are cheaper and faster (doc 04, §2.1) |
 | **Budget cap** | A per-session limit on cloud LLM spending; when reached, the gateway switches to local routes instead of stopping the game (doc 04, §2.4) |

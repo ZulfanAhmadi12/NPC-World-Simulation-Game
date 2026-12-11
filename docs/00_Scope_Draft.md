@@ -182,6 +182,7 @@ This is the hardest design problem. **Autonomous agents and a scripted plot pull
 **[PROPOSAL] Solution: a "Story Director" with soft beats**
 - The main storyline is a set of **story beats** (key events), not fixed scenes.
 - Each beat has **preconditions** (world state, character state) and **goals that are injected** into key characters' agents. For example, the Heir now wants to claim the throne.
+  - *Note 2026-12-11:* decided in [doc 04 §3](04_AI_Agent_Architecture.md) (D48) as **goal suggestions** that the agent weighs and may refuse; beats name **roles, not persons**, and have timeout fallbacks.
 - Agents pursue those goals in their own way. The Director watches, nudges (events, encounters), and adapts with branches or fallbacks if a key character dies or refuses.
 - Similar approaches: RimWorld's storyteller AI, Left 4 Dead's AI Director, drama managers in interactive fiction research (Façade).
 
