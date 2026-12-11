@@ -259,6 +259,8 @@ Reference architecture: *Generative Agents* (Park et al., Stanford 2023) with me
 | Main-character cognition, reflection, Story Director, dream interpretation | Cloud API (higher quality) |
 | Fallback when offline | Local model for everything (lower quality) |
 
+*Note 2026-12-11:* refined by the ✅ route table in [doc 04 §2.2](04_AI_Agent_Architecture.md) (D44). Since all crew members are full agents (D43), routing now depends on **what is happening** (routine vs. important), not on which NPC is thinking.
+
 - A single **LLM gateway** interface in code means the backend can be switched per task by config.
 - Cost is only your own play time in MVP-01, so it is easy to measure, which feeds the feasibility study.
 

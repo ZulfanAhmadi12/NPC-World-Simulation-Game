@@ -137,9 +137,9 @@
 | **Truth tier** | How an agent may know a piece of lore: **open** (anyone can know), **discoverable** (released only by a world event), **hidden** (never stated by any agent) (doc 04, §1.4) |
 | **Lore guard** | The check on story-relevant LLM outputs: no leaked hidden or unlearned truths, no contradiction of 🔒/✅ in narration. NPCs may still hold wrong beliefs (doc 04, §1.4) |
 | **Action vocabulary** | The fixed list of actions an LLM output may choose from (gather, build, pray, offer, talk, explore, rest, flee, …) (doc 04, §1.7) |
-| **Route table** | [PROPOSAL] The configuration that tells the LLM gateway which backend and model handle each task type, and what to fall back to (doc 04, §2.2) |
-| **Prompt caching** | [PROPOSAL] Reusing the unchanging start of a prompt (rules, lore, identity card) across calls, so they are cheaper and faster (doc 04, §2.1) |
-| **Budget cap** | [PROPOSAL] A per-session limit on cloud LLM spending; when reached, the gateway switches to local routes instead of stopping the game (doc 04, §2.4) |
+| **Route table** | The configuration that tells the LLM gateway which backend and model handle each task type, and what to fall back to (doc 04, §2.2) |
+| **Prompt caching** | Reusing the unchanging start of a prompt (rules, lore, identity card) across calls, so they are cheaper and faster (doc 04, §2.1) |
+| **Budget cap** | A per-session limit on cloud LLM spending; when reached, the gateway switches to local routes instead of stopping the game (doc 04, §2.4) |
 | **Record and replay** | Logging every LLM output so a run can be replayed exactly from the seed plus the log (doc 04, §1.6) |
 
 ---

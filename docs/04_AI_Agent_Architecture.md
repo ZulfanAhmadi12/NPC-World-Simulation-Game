@@ -2,7 +2,7 @@
 
 > Companion to [00_Scope_Draft.md](00_Scope_Draft.md), sections S4 and S4b. Problem statement agreed 2026-12-11 (decision D42).
 > **Status:** design level, **stack-agnostic** (no code, schemas, or class names until the stack question Q9 is decided).
-> Written and reviewed **one section at a time**. Section 1 is decided; section 2 is drafted; sections 3–4 are placeholders.
+> Written and reviewed **one section at a time**. Sections 1–2 are decided; sections 3–4 are placeholders.
 > Markers: ✅ decided · [PROPOSAL] · [DECIDE] · 🔒 fixed truth (see the [glossary](03_Glossary.md)).
 
 **Problem statement.** Scope S4 outlines four agent layers, local and cloud routing, and one LLM gateway. It does not yet define how memories are stored and recalled, how the god's signs reach an agent, how agents stay inside the lore while hidden truths are kept from them, how the Story Director nudges, how asynchronous LLM thinking fits a deterministic simulation, or how the VRAM and cost budgets are enforced. This document defines those parts, plus feasibility experiments that answer [scope §6](00_Scope_Draft.md) questions 1–5, so Phase 0.5 can be planned.
@@ -80,8 +80,8 @@ When a check fails, the output is regenerated once; if it fails again, a safe fa
 
 ---
 
-## 2. LLM Gateway, Routing, and Budgets [PROPOSAL]
-Drafted 2026-12-11 (D44, proposed; open question Q26). Builds on section 1 and the ✅ hybrid decision in scope S4. Numbers are **first estimates** for the feasibility experiments (section 4) to check, not promises.
+## 2. LLM Gateway, Routing, and Budgets ✅
+Decided 2026-12-11 (D44). Builds on section 1 and the ✅ hybrid decision in scope S4. Numbers are **first estimates** for the feasibility experiments (section 4) to check, not promises.
 
 ### 2.1 The gateway contract
 Every LLM call goes through the **LLM gateway** (AGENTS.md). Nothing else talks to a model.
