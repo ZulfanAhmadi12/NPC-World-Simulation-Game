@@ -191,7 +191,7 @@ This is the hardest design problem. **Autonomous agents and a scripted plot pull
 | Main storyline | 4–6 key characters | Authored beats, flexible execution |
 | Personal stories | Every other NPC | Fully emergent (from goals, needs, relationships) |
 
-*Note 2026-12-11 (fixes Consistency watch C3):* this table was written for the village setting. The **island crew** for the MVP is proposed in [Lore Bible §5b](02_Lore_Bible.md). Keep this table as a starting point for the **mainland** cast in the next major version.
+*Note 2026-12-11 (fixes Consistency watch C3):* this table was written for the village setting. The **island crew** for the MVP is decided in [Lore Bible §5b](02_Lore_Bible.md). Keep this table as a starting point for the **mainland** cast in the next major version.
 
 **[PROPOSAL] Starting ensemble of main characters (each with a role in the plot):**
 | Role | Archetype | Narrative function |
@@ -273,7 +273,7 @@ Design rule for L1: NPCs should **grow and change**, not become *optimal*. A per
 ### S5. Non-Agent Entities (World Objects and Ecology)
 No LLM. Simple, rule-based, and cheap.
 
-*Note 2026-12-11 (fixes Consistency watch C4):* the examples in this table are **generic** and fit the mainland. The **island** has no large game (except the guardian beast), no farm animals, and no crops at the start; its ecology is in [Lore Bible §5c](02_Lore_Bible.md) (proposed, D39). The behaviors in the table (deplete, regrow, populations that can go extinct) still apply.
+*Note 2026-12-11 (fixes Consistency watch C4):* the examples in this table are **generic** and fit the mainland. The **island** has no large game (except the guardian beast), no farm animals, and no crops at the start; its ecology is in [Lore Bible §5c](02_Lore_Bible.md) (decided, D39). The behaviors in the table (deplete, regrow, populations that can go extinct) still apply.
 | Type | Examples | Behavior |
 |---|---|---|
 | Resources | Trees, stone, ore, herbs, water | Deplete when harvested, regrow over time (trees regrow, ore does not or does slowly) |

@@ -92,8 +92,8 @@ Decided 2026-12-11 (D29). This is the story of how the god came to be sealed. Th
 
 ---
 
-## 4c. The Player's Identity [PROPOSAL]
-Owner's idea, 2026-12-11 (D30, proposed). Not canon until confirmed (open question Q18).
+## 4c. The Player's Identity ✅
+Owner's idea, decided 2026-12-11 (D30). This is the **top hidden truth**: the AI agents must never reveal it before the last memory fragment.
 
 - **The player is the First Questioner.** Over the centuries inside the god, the soul of the one who questioned (beat 6 in section 4b) became the god's new mind. The player does not know this at the start (amnesia, D21).
 - **The old god is still underneath.** Its hunger remains as a pull and a temptation, not as a second voice the player hears.
@@ -116,8 +116,8 @@ The authored skeleton covers acts, fixed truths, and remnant locations. **The AI
 
 ---
 
-## 5b. The Shipwreck Crew [PROPOSAL]
-Drafted 2026-12-11 (D32, proposed; open question Q19). Built on the decided premise (scope §1b): a Norse longship with raiders, captive thralls, a captured monk, and a Saxon noble hostage. About **12 people**, within the 8–15 limit. These roles are **starting points, not scripts**: every NPC keeps free will, and the Story Director only nudges.
+## 5b. The Shipwreck Crew ✅
+Decided 2026-12-11 (D32; additions D41). Built on the decided premise (scope §1b): a Norse longship with raiders, captive thralls, a captured monk, and a Saxon noble hostage. About **12 people**, within the 8–15 limit. These roles are **starting points, not scripts**: every NPC keeps free will, and the Story Director only nudges.
 
 ### Main cast
 | Role | Name | Who they are | Starting faith | Why they matter |
@@ -126,10 +126,10 @@ Drafted 2026-12-11 (D32, proposed; open question Q19). Built on the decided prem
 | **The Captain** | **Ulfar** | Leader of the raid; hard and practical. He owns the thralls and the hostage | The Northmen's gods | Authority and order: decides who works, eats, and leaves |
 | **The Steersman** | **Kolbeinn** | An old navigator, deeply devout in the old ways | The Northmen's gods | **Escape needs him** (navigation). A loving, faithful elder: the echo of the high priest who chose his own child (section 4b, beat 3) |
 | **The Young Raider** | **Eyvind** | Kolbeinn's grandson, about 17, on his first raid. During the storm he obeyed an order to throw captives overboard to lighten the ship | The Northmen's gods | **The most likely new First Questioner:** someone who did terrible things out of obedience, and may start to question |
-| **The Monk** | **Brother Oswin** | A captured monk of the Church of the One. He can read, and he knows medicine | Church of the One | **Reads and interprets the inscriptions**, so he can turn people against the god or toward it. The healer |
+| **The Monk** | **Brother Oswin** | A captured monk of the Church of the One. He can read, and he knows medicine | Church of the One | **Reads and interprets the inscriptions**, so he can turn people against the god or toward it. The healer The inscriptions are in the ancient worshippers' script, which no living person can read: he **deciphers them slowly**, from pictures, repeated signs, and the Hermit's guesses (D41) |
 | **The Hostage** | **Aelfwyn** | The young daughter of a Saxon lord, held for ransom | Church of the One | Wants to escape more than anyone, but does not believe: in direct conflict with the player goal |
 | **The Shadow** *(Act 2–3)* | **Bersi** | Ulfar's second-in-command; bitter and ambitious | The Northmen's gods, later the **relics** | Finds the relics of the god's ancient supporters (D27) and builds a cult that wants the **old demands** (sacrifice). He worships the god the cruel way, and is the main temptation in section 4c |
-| **The Hermit** | *(name forgotten)* | Survivor of an earlier wreck; lived for years near the ward stones (section 2) | Unclear | Source of lore; unreliable. He has **lost his own name**, an echo of the god's erased name (D31) |
+| **The Hermit** | *(name forgotten)* | Survivor of an earlier wreck; lived for years near the ward stones (section 2) | Unclear | Source of lore; unreliable. He has **lost his own name**, an echo of the god's erased name (D31) He came on an earlier ship. His crew tried to escape, and **their failed boat lies in the Ship Graveyard**: he watched them die at the Sea Warden, which is why he fears the sea (D41) |
 
 ### Supporting crew
 About 4 NPCs with full agents and **personal stories only** (no authored arc): two or three oarsmen (raiders), a captive **carpenter-smith** (a thrall whose skill ship-building needs), and a **captive child**.
@@ -138,12 +138,14 @@ About 4 NPCs with full agents and **personal stories only** (no authored arc): t
 - **Starting faiths:** 6 follow the Northmen's gods, 2 the Church of the One, 2 have no faith, and the rest are unclear. Every faith starts *against* the forgotten god, except the people no one ever listened to.
 - **The ancient story can repeat** (Kolbeinn and Eyvind; Bersi and the relics), but only if the agents choose it.
 - **Who escapes is a hard choice:** Kolbeinn knows the sea, Aelfwyn wants to leave most, Signy believes most, Eyvind is the moral question.
+- **The player often understands an inscription first.** The god's memory fragments can show its meaning before Oswin deciphers it, but the god cannot simply tell him (D4): the player can only nudge, and watch him get close or misread it (D41).
+- **Possible event, not canon:** a noble wreck in the Ship Graveyard may bear the sign of **Aelfwyn's family**. The Story Director may create it; it is not a fixed fact (D41).
 - **Names** are ordinary historical name styles. Names used in *Vinland Saga* and *Vikings* were avoided on purpose.
 
 ---
 
-## 5c. The Island [PROPOSAL]
-Drafted 2026-12-11 (D33, D34, and polish D39; proposed; open question Q20). **Being polished.** A cold, windy island in a North Atlantic style: black sand, moor and peat, bird cliffs, fog. About **a day's walk around**: small enough to build by hand, big enough that going further means taking risks.
+## 5c. The Island ✅
+Decided 2026-12-11 (D33, D34, D35, D39; additions D41). Details such as ward stone weights and travel times are first drafts, to be balanced in play. A cold, windy island in a North Atlantic style: black sand, moor and peat, bird cliffs, fog. About **a day's walk around**: small enough to build by hand, big enough that going further means taking risks.
 
 - **Season of the wreck:** late autumn, so winter arrives in Acts 1–2. Cold and hunger create prayer.
 - **Food is scarce and fragile:** seals on the skerry, fish near the shore, seabirds and eggs at the cliffs, hares on the moor. There is **no large game** except the guardian beast. Animal populations can shrink if over-hunted (ecological spawning, scope S5).
@@ -183,14 +185,14 @@ Drafted 2026-12-11 (D33, D34, and polish D39; proposed; open question Q20). **Be
 - **Mystery by distance:** the nearest places hold the first clues; the deepest truth lies in the hardest place to reach.
 - **Each place = resource + danger + clue**, so NPCs go there for their own reasons (cold, hunger, curiosity), and story follows.
 
-### The Tower [PROPOSAL]
+### The Tower ✅
 A towering stone tower on the Watch, visible from the Wreck Shore on the first day. For the Northmen, who build in wood and turf, a stone tower that tall is uncanny: "who built that?" is the first mystery.
 - The **ancient worshippers** built it as the sea god's **beacon-temple**, to honor the god and watch the sea.
 - After the sealing, the priests made it the **spine of the seal**: the crown stone sits at the top.
 - Climbing it is the last step before facing the Sea Warden (Act 4).
 - *Fallback idea, not adopted:* the beacon once lured ships to wreck as offerings.
 
-### The Underneath [PROPOSAL]
+### The Underneath ✅
 The sea's realm reaches inside the rock. Four layers, each deeper and later:
 
 | Layer | What it is | Survival use | Story role | Act |
@@ -202,8 +204,8 @@ The sea's realm reaches inside the rock. Four layers, each deeper and later:
 
 The Tower above and the Deep below form one vertical line: the seal's spine, from the crown stone to the binding place.
 
-### Ward stone positions [PROPOSAL]
-Drafted 2026-12-11 (D35, proposed). Principles: each stone hides something the story needs hidden; survival needs lead NPCs to topple them (🔒 L5); the Wreck Shore, the Ship Graveyard, and the upper caves stay **outside every null zone**, so the god can act there from the start.
+### Ward stone positions ✅
+Decided 2026-12-11 (D35). Principles: each stone hides something the story needs hidden; survival needs lead NPCs to topple them (🔒 L5); the Wreck Shore, the Ship Graveyard, and the upper caves stay **outside every null zone**, so the god can act there from the start.
 
 | Stone | Where | What its null zone hides from the god | How survival topples it | Seal weight |
 |---|---|---|---|---|
@@ -219,7 +221,7 @@ Drafted 2026-12-11 (D35, proposed). Principles: each stone hides something the s
 - **The order is not scripted.** Distance and need make a *likely* order: Moor → Bog or Cliffs → Settlement or Wood → Crown.
 - **Weights are a first draft**, to be balanced later. Smaller acts (killing a guardian, removing relics, defacing inscriptions) may also weaken the seal a little.
 
-### Making the island feel bigger than it is [PROPOSAL]
+### Making the island feel bigger than it is ✅
 The physical size stays about a day's walk around. The *felt* size comes from:
 - **The god's fog of war:** the player **cannot see inside null zones**. Most of the island is hidden at the start; each fallen stone reveals more.
 - **Tides and seasons change the map:** paths open at low tide, the bog freezes in winter, storms close the cliffs.
@@ -228,10 +230,10 @@ The physical size stays about a day's walk around. The *felt* size comes from:
 - **Tides follow the moon.** Normal low tides (twice a day) open the Sea Cave. Only the **lowest tides of the month**, at new and full moon, open the way to **the Deep**. The deepest truth can be reached only a few days each month: a natural story clock.
 - **Fog and sightlines:** you always *see* the Tower, never the way to it.
 
-### Why so many ships wreck here [PROPOSAL]
+### Why so many ships wreck here ✅
 **The god's hunger still pulls ships in, and the seal stops them from leaving.** Even sealed, the old god's hunger (D24; section 4c) calls ships across the sea. The Sea Warden lets them in but none out. Over centuries the island collected wrecks from many lands and eras, including the survivors' own ship, which the player-god may have drawn in without knowing.
 
-### The Ship Graveyard: what the wrecks hold [PROPOSAL]
+### The Ship Graveyard: what the wrecks hold ✅
 Merchant ships, noble ships, and war ships of many ages.
 
 | What | Example (Viking Age plausible) | Use on the island | Hook for the mainland (next major version) |
@@ -264,7 +266,7 @@ Owner's idea, 2026-12-11, with option A (D37, proposed; open question Q22). Insp
 - Monsters are **non-agent entities** (rule-based, never call an LLM).
 - **Monsters are not guardians.** Guardians *protect* the ward stones (the sealers' watchmen). Monsters are *wild hunger* from outside. Guardians may even fight monsters.
 - Only **clues** about their origin appear on the island: strange wounds, a drifting crate with an Empire seal, wreck goods from the Land of Monsters' coast.
-- Under section 4c (proposed), the player meets their own old cruelty in the world: the monsters are made from the god's flesh.
+- Under section 4c (decided, D30), the player meets their own old cruelty in the world: the monsters are made from the god's flesh.
 
 ### Off the island (next major version)
 - The nearest mainland coast is the **Land of Monsters**. Escaping the island lands the believers there, so they must **escape the Land of Monsters too**: a clear goal for the next major version.
@@ -296,7 +298,7 @@ Two overlapping layers (D38, proposed): **nothing comes back from the island, an
 - ✅ How the split ended → slowly and at great cost, the priesthood was won over and sealed the god; the supporters' objects can become relics (D27)
 - ✅ The horrendous truth → the drowned live on inside the god, and its returning memories are partly theirs, ending with the First Questioner's (D28)
 - ✅ The struggle's key events → the 7 beats in section 4b (D29)
-- [PROPOSAL] The island's geography → drafted in section 5c (D33, waiting for confirmation, Q20)
-- [PROPOSAL] The shipwreck crew → drafted in section 5b (D32, waiting for confirmation, Q19)
+- ✅ The island's geography → section 5c (D33, D34, D35, D39, D41)
+- ✅ The shipwreck crew → section 5b (D32, D41)
 - ✅ Who erased the god's name? → the sealing priests, so no one could pray to it again (D31)
 - [ ] The god's lost name (what it was)

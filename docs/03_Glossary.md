@@ -24,7 +24,7 @@
 | **Story / Plot** | The sequence of events that happens *during* the game | Shipwreck → finding the stones → learning the truth → escape |
 | **Narrative** | *How* the story is told to and experienced by the player | Prayers, NPC dialogue, inscriptions, the god's returning memories, the chronicle |
 | **Character** | A person in the world, with a personality, goals, memories, and relationships | The First Believer, the monk, the hermit |
-| **Main cast** | The few characters who carry the main storyline, each with a defined role | The island crew proposed in lore bible §5b: Signy (First Believer), Ulfar, Kolbeinn, Eyvind, Brother Oswin, Aelfwyn, Bersi, the Hermit. The older archetypes in scope S3 are for the mainland |
+| **Main cast** | The few characters who carry the main storyline, each with a defined role | The island crew in lore bible §5b (decided, D32): Signy (First Believer), Ulfar, Kolbeinn, Eyvind, Brother Oswin, Aelfwyn, Bersi, the Hermit. The older archetypes in scope S3 are for the mainland |
 | **Protagonist** | The central character of a story. In this game *every* NPC is the protagonist of their own personal story | — |
 | **Canon** | Everything officially true in the game's world | Everything in the lore bible marked ✅ or 🔒 |
 | **Tone** | The emotional feeling of the game | "Grim but humane" (decided, D2) |
@@ -82,20 +82,20 @@
 ## 5. Island Lore Terms
 | Term | Definition |
 |---|---|
-| **The Forgotten God** | The player. An old god of the sea, sealed on the island, whose name was erased by the sealing priests. It has lost most of its memory |
+| **The Forgotten God** | The player. An old god of the sea, sealed on the island, whose name was erased by the sealing priests. Its new mind is the soul of the First Questioner (D30, a hidden truth). It has lost most of its memory |
 | **The Seal** | The binding that keeps the god trapped on the island. Weakened but not broken |
 | **The First Questioner** | The ancient priest who carried out the drownings, then became the first to question the god's demands. The central character of the ancient story (D26) |
 | **The Sealer** | Whoever created the seal: the god's own ancient worshippers, whose priests sealed it with their lives (🔒 L6) |
 | **Remnant** | Anything the sealer left behind to maintain the seal |
 | **Ward Stone** | A carved standing stone that anchors the seal and creates a null zone |
-| **Crown stone** | [PROPOSAL] The last and strongest ward stone, on the island's highest hill (the Watch). See lore bible §5c |
-| **The Tower** | [PROPOSAL] The ancient stone beacon-temple on the Watch, later the spine of the seal, with the crown stone at its top. See lore bible §5c |
-| **The Underneath** | [PROPOSAL] The underground of the island in four layers: upper caves, the priests' catacombs, tidal passages, and the Deep |
-| **The Deep** | [PROPOSAL] The lowest layer of the Underneath, under the Tower's roots, where the god is bound |
-| **Ship Graveyard** | [PROPOSAL] The reef coast and tidal caves where wrecks of many ages lie. Source of wreck goods |
-| **Spring tide** | [PROPOSAL] The lowest tides of the month, at new and full moon. Only then is the way to the Deep open. (Not the season spring.) |
+| **Crown stone** | The last and strongest ward stone, on the island's highest hill (the Watch). See lore bible §5c |
+| **The Tower** | The ancient stone beacon-temple on the Watch, later the spine of the seal, with the crown stone at its top. See lore bible §5c |
+| **The Underneath** | The underground of the island in four layers: upper caves, the priests' catacombs, tidal passages, and the Deep |
+| **The Deep** | The lowest layer of the Underneath, under the Tower's roots, where the god is bound |
+| **Ship Graveyard** | The reef coast and tidal caves where wrecks of many ages lie. Source of wreck goods |
+| **Spring tide** | The lowest tides of the month, at new and full moon. Only then is the way to the Deep open. (Not the season spring.) |
 | **Skerry** | A small rocky islet. The Skerry lies off the Wreck Shore; seals (the animals) live there. Not related to the Seal (the god's prison) |
-| **Fog of war (god's)** | [PROPOSAL] The player cannot see inside null zones; the visible island grows as ward stones fall |
+| **Fog of war (god's)** | The player cannot see inside null zones; the visible island grows as ward stones fall |
 | **Working name** | A place name used by the docs until play gives it a real one. The survivors may name places themselves |
 | **Guardian** | A bound creature or spirit that wakes when the seal is disturbed |
 | **Monster** | [PROPOSAL] A creature made from the God's Flesh in the Land of Monsters; carries the god's hunger and sometimes washes up on the island. Not a guardian. See lore bible §5d |
