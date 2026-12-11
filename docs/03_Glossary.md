@@ -24,7 +24,7 @@
 | **Story / Plot** | The sequence of events that happens *during* the game | Shipwreck → finding the stones → learning the truth → escape |
 | **Narrative** | *How* the story is told to and experienced by the player | Prayers, NPC dialogue, inscriptions, the god's returning memories, the chronicle |
 | **Character** | A person in the world, with a personality, goals, memories, and relationships | The First Believer, the monk, the hermit |
-| **Main cast** | The few characters who carry the main storyline, each with a defined role | First Believer, Skeptic Priest, Heir, Warrior, Outsider (the hermit) |
+| **Main cast** | The few characters who carry the main storyline, each with a defined role | The island crew proposed in lore bible §5b: Signy (First Believer), Ulfar, Kolbeinn, Eyvind, Brother Oswin, Aelfwyn, Bersi, the Hermit. The older archetypes in scope S3 are for the mainland |
 | **Protagonist** | The central character of a story. In this game *every* NPC is the protagonist of their own personal story | — |
 | **Canon** | Everything officially true in the game's world | Everything in the lore bible marked ✅ or 🔒 |
 | **Tone** | The emotional feeling of the game | "Grim but humane" (decided, D2) |

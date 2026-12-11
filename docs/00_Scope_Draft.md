@@ -152,6 +152,8 @@ My recommendation: **A + elements of C later.** Start with the Forgotten God. In
 
 **✅ Decided:** Fictional, heavily inspired by Viking Age Europe. Suggested starting map: one coastal valley village in a southern kingdom (Anglo-Saxon or Frankish analog), where Norse raiders arrive in Act 1.
 
+*Note 2026-12-11 (fixes Consistency watch C1):* the ✅ part of this decision is the setting (D3). The **MVP starts on the mythical island** (D12, section 1b), not in a village. The valley village above, and "Phase scale 1" in the list above, describe the **mainland** setting for the next major version.
+
 ---
 
 ### S3. Narrative: Main Storyline and Emergent Stories
@@ -168,6 +170,8 @@ This is the hardest design problem. **Autonomous agents and a scripted plot pull
 |---|---|---|
 | Main storyline | 4–6 key characters | Authored beats, flexible execution |
 | Personal stories | Every other NPC | Fully emergent (from goals, needs, relationships) |
+
+*Note 2026-12-11 (fixes Consistency watch C3):* this table was written for the village setting. The **island crew** for the MVP is proposed in [Lore Bible §5b](02_Lore_Bible.md). Keep this table as a starting point for the **mainland** cast in the next major version.
 
 **[PROPOSAL] Starting ensemble of main characters (each with a role in the plot):**
 | Role | Archetype | Narrative function |

@@ -8,9 +8,7 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 
 | ID | Clash | Where | Suggested fix |
 |---|---|---|---|
-| C1 | Scope S2 says "✅ Decided: … one coastal valley village in a southern kingdom, where Norse raiders arrive in Act 1". This contradicts **D12** (✅: the MVP is one mythical island) | [Scope S2](../00_Scope_Draft.md) | Mark the village as the **mainland** setting for the next major version, not the MVP start |
-| C2 | The glossary's "Main cast" example lists the old village archetypes (Skeptic Priest, Heir, Warrior, Outsider) instead of the island crew | [Glossary §2](../03_Glossary.md) | Update the example after the crew is confirmed (Q19) |
-| C3 | Scope S3's "Starting ensemble of main characters" table was written for the village setting | [Scope S3](../00_Scope_Draft.md) | Add a note pointing to the island crew ([Lore Bible §5b](../02_Lore_Bible.md)); keep the table for the mainland version |
+| — | None open. (C1–C3 fixed 2026-12-11) | — | — |
 
 ## Lore and story
 | ID | Question | Recommendation | Source |
