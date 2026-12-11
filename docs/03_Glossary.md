@@ -79,9 +79,9 @@
 ## 5. Island Lore Terms
 | Term | Definition |
 |---|---|
-| **The Forgotten God** | The player. An old god sealed on the island, whose name was erased |
+| **The Forgotten God** | The player. An old god of the sea, sealed on the island, whose name was erased. It has lost most of its memory |
 | **The Seal** | The binding that keeps the god trapped on the island. Weakened but not broken |
-| **The Sealer** | Whoever created the seal. Identity: [DECIDE] |
+| **The Sealer** | Whoever created the seal: the god's own ancient worshippers, whose priests sealed it with their lives (🔒 L6) |
 | **Remnant** | Anything the sealer left behind to maintain the seal |
 | **Ward Stone** | A carved standing stone that anchors the seal and creates a null zone |
 | **Guardian** | A bound creature or spirit that wakes when the seal is disturbed |
@@ -128,6 +128,7 @@
 | **MVP (Minimum Viable Product)** | The smallest version that proves the idea. **MVP-01** = the personal-play island version |
 | **Prototype** | A rough build to test one idea |
 | **Vertical slice** | A small, polished part of the game that represents the final quality |
+| **Look test** | A small test scene built only to check an art style: does it look good, and does it fit the VRAM budget while the local LLM runs? Planned for the vertical slice phase |
 | **Placeholder art** | Temporary visuals used until the final art exists |
 | **Asset / Asset pack** | Ready-made art, sound, or models (often bought or free) |
 | **Engine** | The software framework the game is built in (e.g., Godot, Unity) |

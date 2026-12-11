@@ -15,10 +15,11 @@
 - Workflow: git repo (branch `develop`) and [.claude/workflow.md](../../.claude/workflow.md) (decisions D18–D20)
 
 ## In progress
-- Lore bible: waiting on the three core lore decisions (see open questions Q1–Q3)
+- Visual style: new shortlist rank 1 [PROPOSAL] "grounded atmospheric 3D" (D23), to be confirmed by a look test in the vertical slice
+- Lore bible: core lore decided 2026-12-11 (sealer = the god's own worshippers 🔒 L6; amnesia D21; god of the sea D22)
 
 ## Next actions
-1. Owner decides: who sealed the god, god amnesia, and the god's domain ([open-questions.md](open-questions.md) Q1–Q3).
+1. Owner decides why the worshippers came to fear the god ([open-questions.md](open-questions.md) Q12).
 2. Lore bible: the shipwreck crew (main cast, names, faiths, relationships) and the island geography.
 3. Consider splitting the lore bible into Lore / World / Story docs (glossary definitions).
 4. Then define the AI agent architecture (scope S4) for the headless sim (Phase 0.5).

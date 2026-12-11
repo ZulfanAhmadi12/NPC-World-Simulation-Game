@@ -275,10 +275,11 @@ God-view games need a camera that sees many NPCs at once and still shows individ
 
 **Constraints:** solo developer who can't draw, 12 GB VRAM shared with the LLM, Viking Age setting.
 
-**[PROPOSAL]** Shortlist for a later mock-up:
-1. **Low-poly stylized 3D** (Northgard, Bad North, Valheim mood) using ready-made asset packs.
-2. **Top-down pixel art** (WorldBox, Stardew Valley, Songs of Syx) using ready-made sprite packs.
-In both cases, use **2D illustrated portraits** for the main cast in dialogue and the NPC inspector.
+**[PROPOSAL]** Shortlist for a later mock-up (updated 2026-12-11; details in [01_Visual_Style_Options.md §D](01_Visual_Style_Options.md)):
+1. **Grounded atmospheric 3D** (Manor Lords, Total War mood): realistic lighting and terrain, simplified people seen from above, painted portraits and UI. Confirm with a **look test** in the vertical slice.
+2. **Low-poly stylized 3D** (Northgard, Bad North, Valheim mood) using ready-made asset packs.
+3. **Top-down pixel art** (WorldBox, Stardew Valley, Songs of Syx) using ready-made sprite packs.
+In all cases, use **2D illustrated portraits** for the main cast in dialogue and the NPC inspector.
 
 For MVP-01: **placeholder or debug visuals only.** Art style should not block the AI and simulation feasibility test.
 

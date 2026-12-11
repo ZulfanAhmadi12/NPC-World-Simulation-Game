@@ -80,10 +80,15 @@ Black & White (1–2), Populous: The Beginning, From Dust, Godus, Reus, WorldBox
 ---
 
 ## D. Shortlist Recommendation
+**[PROPOSAL] (2026-12-11, owner's taste: Manor Lords, Total War: Three Kingdoms, Total War: Shogun 2).** The new rank 1 is **Grounded atmospheric 3D**. The previous rank 1 moves to rank 2.
+
 | Rank | Combination | Why |
 |---|---|---|
-| 1 | **B1/B3 low-poly stylized 3D + C4/C2 characters + C3 anime portraits** (Northgard × Bad North mood) | Strong Viking fit, god-view friendly, asset packs exist, light on VRAM |
-| 2 | **A2/A3 pixel top-down + C2 chibi + C3 portraits** (WorldBox × Stardew) | Cheapest and most beginner-friendly. Many NPCs on screen. Lowest VRAM |
-| 3 | **B5 diorama** on top of option 1 (tilt-shift and depth of field in post-processing) | Adds the "god looking at a toy world" feeling almost for free |
+| 1 | **Grounded atmospheric 3D:** realistic lighting, fog, and terrain (CC0 photoscanned textures) + simplified semi-realistic people seen from the god-view camera + painted portraits and a painted or carved Norse-style UI. Later: a **B9 painted campaign map** for the island overview | Closest to the owner's taste (Manor Lords × Total War). The feel comes mostly from lighting, terrain, and color grading, which are engine work and suit a programmer. At god-view height, people only need to read clearly, not be detailed. Manor Lords' published recommended GPU is about 6 GB VRAM class. **Risks:** more VRAM than options 2–3, and it pulls the engine choice toward Unreal (see open question Q8) |
+| 2 | **B1/B3 low-poly stylized 3D + C4/C2 characters + C3 anime portraits** (Northgard × Bad North mood) | Strong Viking fit, god-view friendly, asset packs exist, light on VRAM |
+| 3 | **A2/A3 pixel top-down + C2 chibi + C3 portraits** (WorldBox × Stardew) | Cheapest and most beginner-friendly. Many NPCs on screen. Lowest VRAM |
+| 4 | **B5 diorama** on top of option 2 (tilt-shift and depth of field in post-processing) | Adds the "god looking at a toy world" feeling almost for free |
+
+**[PROPOSAL] How to confirm rank 1:** a **look test** in the vertical slice phase: one small coastal scene with a few figures, fog, and sunset light, rendered **while the local LLM is running**. It answers two questions at once: does it look good, and does it fit in 12 GB VRAM? If it fails, fall back to rank 2.
 
 **MVP-01:** A1 (text log + simple 2D debug map). Decide the art style during the vertical slice phase.

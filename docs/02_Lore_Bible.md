@@ -12,6 +12,9 @@
 - 🔒 The shipwreck survivors' **arrival and prayers** give the god a tiny amount of divine power, enough to interfere with the world, **but only on the island**.
 - 🔒 **The sealer left things behind on the island** to keep the god sealed. They still remain.
 - 🔒 **The seal unravels while people struggle to survive.** Survival forces them to explore, take resources, and break things, and that weakens the seal further.
+- 🔒 **The sealer was the god's own ancient worshippers.** They loved the god, then came to fear it. Their priests sealed it with their own lives. (Why they came to fear it: see section 6.)
+- ✅ The god is a god of **the sea**: the sea, storms, and the drowned.
+- ✅ The god has **amnesia**. Its memories return in fragments as the seal weakens.
 
 ---
 
@@ -51,8 +54,9 @@ Example unlock path:
 
 ---
 
-## 4. Who Sealed the God? [DECIDE]
+## 4. Who Sealed the God? ✅
 This is the central mystery. It must be a 🔒 fixed truth.
+**Decided 2026-12-11: option A, the god's own worshippers** (decision L6). The other options are kept below for reference.
 
 | Option | Truth | Twist potential |
 |---|---|---|
@@ -62,7 +66,7 @@ This is the central mystery. It must be a 🔒 fixed truth.
 | **D. A mix** | E.g., worshippers sealed it, *with help* from a rival god who wanted it gone | Layered mystery, harder to write coherently |
 
 **Related decision:** Does the god (the player) **remember** its past?
-- **[PROPOSAL] Amnesia.** Memories return in fragments as the seal weakens. The player learns the truth at the same pace as the survivors, which makes a natural mystery structure.
+- ✅ **Amnesia** (decided 2026-12-11, D21). Memories return in fragments as the seal weakens. The player learns the truth at the same pace as the survivors, which makes a natural mystery structure.
 
 ---
 
@@ -79,9 +83,10 @@ The authored skeleton covers acts, fixed truths, and remnant locations. **The AI
 ---
 
 ## 6. Open Questions
-- [DECIDE] Who sealed the god? (section 4)
-- [DECIDE] Does the god have amnesia?
-- [DECIDE] The god's nature: what is it the god *of*? (sea, death, earth, harvest, storm, dreams…). This shapes its miracles and its name.
+- ✅ Who sealed the god? → its own worshippers (section 4, L6)
+- ✅ Does the god have amnesia? → yes, memories return as the seal weakens (D21)
+- ✅ The god's nature: what is it the god *of*? → the sea: the sea, storms, and the drowned (D22). This shapes its miracles and its name.
+- [DECIDE] **Why did the worshippers come to fear the god?** (a) it demanded too much (sacrifices, the drowned), (b) it caused a catastrophe (a great storm or flood), (c) both. This shapes the inscriptions and the Act 3 reveal.
 - [ ] The island's geography (biomes, landmarks, remnant locations)
 - [ ] The shipwreck crew (names, roles, faiths, relationships)
 - [ ] The god's lost name

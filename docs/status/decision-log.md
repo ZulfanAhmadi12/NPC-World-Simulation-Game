@@ -15,7 +15,7 @@
 | D5 | **Story campaign with endings**, then **sandbox** post-game | ✅ | 2026-10-13 | [Scope S3](../00_Scope_Draft.md) | |
 | D6 | LLM hosting: **hybrid** local (12 GB GPU) + cloud, behind one LLM gateway | ✅ | 2026-10-13 | [Scope S4](../00_Scope_Draft.md) | |
 | D7 | "Self-improving" means L1 in-world reflection + L2 offline system improvement | Proposed | 2026-10-13 | [Scope S4b](../00_Scope_Draft.md) | |
-| D8 | Art style shortlist: low-poly stylized 3D vs. top-down pixel, with 2D portraits | Proposed | 2026-10-13 | [01 Visual Options §D](../01_Visual_Style_Options.md) | |
+| D8 | Art style shortlist: low-poly stylized 3D vs. top-down pixel, with 2D portraits | Superseded | 2026-10-13 | [01 Visual Options §D](../01_Visual_Style_Options.md) | D23 |
 | D9 | Engine: Godot recommended; decide after the headless sim | Proposed | 2026-10-13 | [Scope S8](../00_Scope_Draft.md) | |
 | D10 | **MVP-01 is for personal play only.** Release and business model decided later | ✅ | 2026-10-13 | [Scope S9](../00_Scope_Draft.md) | |
 | D11 | Team: **solo** programmer, planner, and writer; no art skills; no fixed timeline | ✅ | 2026-10-13 | [Scope S10](../00_Scope_Draft.md) | |
@@ -28,6 +28,9 @@
 | D18 | All work is done in **Claude Code only**; no Codex or other agents | ✅ | 2026-12-11 | [AGENTS.md](../../AGENTS.md) | |
 | D19 | Adopt the **Dev-Nika-Workflow** (team lead/planner, implementer, reviewer, QA sessions); config in `.claude/workflow.md`; git with integration branch `develop` and stable branch `main`; plans in `docs/plans/`, reviews in `docs/reviews/` | ✅ | 2026-12-11 | [workflow.md](../../.claude/workflow.md) | |
 | D20 | Risk tier A = lore canon / 🔒 truths, LLM gateway and secrets, sim determinism and saves, stack and dependencies. Models: Opus for planner and reviewer, Sonnet for tier B implementer (Opus for tier A) | ✅ | 2026-12-11 | [workflow.md](../../.claude/workflow.md) § Risk tier A, § Models | |
+| D21 | The god has **amnesia**; memories return in fragments as the seal weakens | ✅ | 2026-12-11 | [Lore Bible §1, §4](../02_Lore_Bible.md) | |
+| D22 | The god is a god of **the sea** (the sea, storms, and the drowned) | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
+| D23 | Art style shortlist: (1) **grounded atmospheric 3D** (Manor Lords × Total War mood), confirmed by a look test in the vertical slice; (2) low-poly stylized 3D; (3) top-down pixel; all with 2D portraits | Proposed | 2026-12-11 | [01 Visual Options §D](../01_Visual_Style_Options.md) | |
 
 ## Lore Decisions (🔒 fixed truths)
 | ID | Fixed truth | Status | Date | Source |
@@ -37,3 +40,4 @@
 | L3 | The survivors' arrival and prayers give the god a tiny amount of divine power, enough to interfere **only on the island** | ✅ 🔒 | 2026-10-14 | [Lore Bible §1](../02_Lore_Bible.md) |
 | L4 | The sealer left things behind on the island to keep the god sealed, and they still remain | ✅ 🔒 | 2026-10-14 | [Lore Bible §1](../02_Lore_Bible.md) |
 | L5 | The seal unravels while the people struggle to survive on the island | ✅ 🔒 | 2026-10-14 | [Lore Bible §1](../02_Lore_Bible.md) |
+| L6 | The sealer was **the god's own ancient worshippers**: they loved the god, then came to fear it, and their priests sealed it with their own lives | ✅ 🔒 | 2026-12-11 | [Lore Bible §1, §4](../02_Lore_Bible.md) |
