@@ -45,7 +45,7 @@ Use progressive disclosure: read [docs/status/current-status.md](docs/status/cur
 | `docs/reviews/` | Review files written by reviewer sessions | When reviewing or fixing review findings |
 | [docs/status/current-status.md](docs/status/current-status.md) | Current phase, recent work, next actions | **Every session, first** |
 | [docs/status/decision-log.md](docs/status/decision-log.md) | **Canonical registry** of all decisions | Before proposing anything; when a decision is made |
-| [docs/status/open-questions.md](docs/status/open-questions.md) | Every open [DECIDE] item and where it lives | Before assuming anything undecided |
+| [docs/status/open-questions.md](docs/status/open-questions.md) | Every open [DECIDE] item and where it lives, plus the **Consistency watch** (known clashes) | Before assuming anything undecided |
 | [docs/03_Glossary.md](docs/03_Glossary.md) | Definitions of all project terms | Whenever you use or introduce a term |
 | [docs/00_Scope_Draft.md](docs/00_Scope_Draft.md) | Vision, USPs, island MVP, core loop, scope areas S1–S10, phases, feasibility questions | Gameplay, scope, phases, AI/tech planning |
 | [docs/01_Visual_Style_Options.md](docs/01_Visual_Style_Options.md) | Art style catalog, references, AI art pipeline | Visual or art tasks |
@@ -80,6 +80,16 @@ If a conflict is not resolved by this order, **stop and ask the owner.** Do not 
 
 ---
 
+## Consistency System
+
+The game is defined one piece at a time, so a new definition can quietly clash with an older one. These guards prevent that (decision D36).
+
+1. **Consistency check on every change.** Before recording any decision, proposal, or term, search all docs for the terms, places, characters, and decisions it touches. Check them against the 🔒 fixed truths, the ✅ decisions, and the glossary. End every report to the owner with a **"Consistency check"** line: "no clashes", or a list of clashes.
+2. **Consistency watch.** A clash that is found but not fixed right away goes into the **"Consistency watch"** section of [open-questions.md](docs/status/open-questions.md) (IDs C1, C2, …). Never leave a known clash unrecorded. Remove an item once it is fixed.
+3. **Define terms in dependency order.** Refine the glossary sections from the foundation up: **Island Lore → God Mechanics → Game Design → Story and World → AI and Technical.** A later section builds on terms that are already settled. If a later definition needs an earlier one changed, raise it with the owner instead of changing it silently.
+
+---
+
 ## Documentation Conventions
 
 - File names: `NN_Title.md` in `docs/` (next free number), with a version line like `(v0.1)` in the title. Status files live in `docs/status/`.
@@ -101,7 +111,7 @@ If a conflict is not resolved by this order, **stop and ask the owner.** Do not 
 - Use **fictional analogs** of real cultures and religions: the **Northmen** (Norse), the **Church of the One** (Christianity-inspired). Don't depict real religions directly. Treat all faiths with respect, even when the story is critical of them.
 - Keep **Viking Age plausibility**: no anachronistic technology, ideas, or language in setting content.
 - *Vinland Saga*, *Vikings*, Total War, and the other references are **inspiration only.** Never copy copyrighted text, characters, names, or plots.
-- Tone: the proposed tone is **"grim but humane"**. Follow it until the owner decides otherwise (see open questions).
+- Tone: **"grim but humane"** (decided, D2).
 - Every NPC is the protagonist of their own life. Avoid flat "quest giver" characters.
 
 ---
@@ -172,7 +182,8 @@ Before working:
 2. If a decision was made: add it to [decision-log.md](docs/status/decision-log.md), update the source doc's marker, and remove it from [open-questions.md](docs/status/open-questions.md).
 3. If new [DECIDE] items appeared: add them to `open-questions.md`.
 4. Check that every link you added or changed points to an existing file.
-5. Report to the owner: what changed (with file links), what is still undecided, and your recommended next step.
+5. Run the **consistency check** (see Consistency System). Add any unfixed clash to the Consistency watch.
+6. Report to the owner: what changed (with file links), what is still undecided, the consistency check result, and your recommended next step.
 
 ### Code phase (placeholder)
 To be defined when the stack is chosen: tests, lint, verification gates, and the LLM cost and latency checks. They will go in [.claude/workflow.md](.claude/workflow.md) § Commands.
@@ -191,7 +202,7 @@ When the stack is decided, add setup, run, test, and lint commands to [.claude/w
 A task is done only when:
 
 - The owner's request is satisfied, **without unrequested changes**.
-- Nothing contradicts a 🔒 fixed truth or a ✅ decision.
+- Nothing contradicts a 🔒 fixed truth or a ✅ decision, and the consistency check was run and reported.
 - Glossary terms are used, and new terms are in the glossary.
 - New ideas are marked [PROPOSAL]. Nothing is marked ✅ or 🔒 without the owner's approval.
 - `current-status.md`, `decision-log.md`, and `open-questions.md` reflect reality.

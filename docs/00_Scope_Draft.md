@@ -38,7 +38,7 @@ To limit scope, the MVP campaign takes place on **one mythical island** instead 
 ### Player goal ✅ DECIDED
 > **Get at least one believing survivor off the island to spread your faith.**
 
-**[PROPOSAL] Why the god wants this (lore tie):** The god is bound to the island. A believer who leaves carries a spark of the god's power with them. **Faith leaving the island is the god's only way out of the prison.** That gives the god a selfish motive alongside a caring one, which creates moral tension.
+**✅ Decided (D15, 2026-12-11): Why the god wants this (lore tie):** The god is bound to the island. A believer who leaves carries a spark of the god's power with them. **Faith leaving the island is the god's only way out of the prison.** That gives the god a selfish motive alongside a caring one, which creates moral tension.
 
 **[PROPOSAL] Win and loss conditions:**
 | Outcome | Condition |
@@ -123,15 +123,16 @@ My recommendation: **A + elements of C later.** Start with the Forgotten God. In
 
 **✅ Setting decided:** A fictional world heavily inspired by the **European Viking Age (~late 8th–11th century)**: the chaotic period when Norse raiders first reached the Christian kingdoms (references: *Vinland Saga*, *Vikings* with Ragnar Lothbrok).
 
-**[PROPOSAL] How the Forgotten God fits this setting:**
+**How the Forgotten God fits this setting** (the core, a third and older god, is ✅ D1a, 2026-12-11; the details below are [PROPOSAL]):
 - Two living faiths collide: the **Northmen's old gods** (raiders) and the **Church of the One** (a fictional analog of the Christian church in the southern kingdoms).
 - **The player is a third, older god.** Both faiths have buried or absorbed this god (an old pre-Norse, pre-Church land spirit of the valley). Chaos, fear, and war make people desperate enough to pray to *anyone*, and that wakes you.
 - The main mystery (the Outsider's arc): who erased your name, and why? Both rival faiths may have a reason to keep it buried.
 - Using fictional analogs instead of real religions keeps creative freedom and avoids depicting real faiths directly.
+- *Note 2026-12-11:* the god is a god of **the sea** (D22), so "land spirit of the valley" above no longer applies. The god was sealed by its own worshippers (🔒 L6), and the sealing priests erased its name (D31), so "both rival faiths" erasing it no longer applies.
 
 **Deliverable for this scope:** Lore bible (cosmology, history timeline, religion, the god's identity, tone). **In progress:** [02_Lore_Bible.md](02_Lore_Bible.md) (the seal, the sealer's remnants, Faith × Seal progression).
 
-**[DECIDE]** Tone. My recommendation: **"Grim but humane"**, like *Vinland Saga*. The world is brutal and violent, but the story asks whether people can choose something better, and the player's god is part of that question.
+**✅ Decided (D2, 2026-12-11):** Tone: **"Grim but humane"**, like *Vinland Saga*. The world is brutal and violent, but the story asks whether people can choose something better, and the player's god is part of that question.
 
 ---
 

@@ -3,13 +3,22 @@
 > Every open [DECIDE] item in the project, with where it lives.
 > When the owner decides one, record it in [decision-log.md](decision-log.md), update the source doc, and **remove it from this list**.
 
+## Consistency watch
+Clashes between documents that are found but not yet fixed (see the Consistency System in [AGENTS.md](../../AGENTS.md)). Remove an item once it is fixed.
+
+| ID | Clash | Where | Suggested fix |
+|---|---|---|---|
+| C1 | Scope S2 says "✅ Decided: … one coastal valley village in a southern kingdom, where Norse raiders arrive in Act 1". This contradicts **D12** (✅: the MVP is one mythical island) | [Scope S2](../00_Scope_Draft.md) | Mark the village as the **mainland** setting for the next major version, not the MVP start |
+| C2 | The glossary's "Main cast" example lists the old village archetypes (Skeptic Priest, Heir, Warrior, Outsider) instead of the island crew | [Glossary §2](../03_Glossary.md) | Update the example after the crew is confirmed (Q19) |
+| C3 | Scope S3's "Starting ensemble of main characters" table was written for the village setting | [Scope S3](../00_Scope_Draft.md) | Add a note pointing to the island crew ([Lore Bible §5b](../02_Lore_Bible.md)); keep the table for the mainland version |
+
 ## Lore and story
 | ID | Question | Recommendation | Source |
 |---|---|---|---|
-| Q12 | **Why did the worshippers come to fear the god?** (a) it demanded too much (sacrifices, the drowned), (b) it caused a catastrophe (a great storm or flood), (c) both | (a): it mirrors the player's own offering mechanic, so the player can repeat history or break it | [Lore Bible §6](../02_Lore_Bible.md), decision L6 |
-| Q4 | **Tone**: confirm "grim but humane"? | Yes | [Scope S1](../00_Scope_Draft.md), decision D2 |
-| Q5 | Confirm the god as a "third god" between the Northmen's gods and the Church of the One | Yes | [Scope S1](../00_Scope_Draft.md), decision D1a |
-| Q6 | Confirm the motive: the god is bound to the island, and escaping faith frees it | Yes | [Scope §1b](../00_Scope_Draft.md), decision D15 |
+| Q18 | Confirm the player's identity: the player is the First Questioner's soul inside the god, and the player's choices decide whether the god becomes evil | Yes | [Lore Bible §4c](../02_Lore_Bible.md), decision D30 |
+| Q19 | Confirm the shipwreck crew (main cast, names, faiths, supporting crew) | Yes; review after the island geography, since places shape roles | [Lore Bible §5b](../02_Lore_Bible.md), decision D32 |
+| Q20 | Confirm the island (places, the Tower, the Underneath, the Ship Graveyard, working names, late autumn wreck). Still rough: polish first | Yes, after polishing; confirm together with the crew (Q19) | [Lore Bible §5c](../02_Lore_Bible.md), decisions D33, D34 |
+| Q22 | Confirm the monsters and the God's Flesh (option A), and design the island monsters: what they look like and how often they arrive | Yes; keep them rare. Design after the island is polished | [Lore Bible §5d](../02_Lore_Bible.md), decision D37 |
 
 ## AI and technical
 | ID | Question | Recommendation | Source |
@@ -27,3 +36,4 @@
 | ID | Question | Source |
 |---|---|---|
 | Q11 | Platform, pricing, and who pays for cloud LLM tokens at release | [Scope S9](../00_Scope_Draft.md) |
+| Q21 | **Mainland cultures** introduced through wreck goods, including **the Empire**, its secret sect, and the Land of Monsters: fictional analog names, kingdoms, and trade (for the next major version) | [Lore Bible §5c, §5d](../02_Lore_Bible.md), decisions D34, D37 |

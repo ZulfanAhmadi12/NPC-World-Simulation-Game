@@ -8,8 +8,8 @@
 | ID | Decision | Status | Date | Source | Replaced by |
 |---|---|---|---|---|---|
 | D1 | The player is a **Forgotten God**, an old god whose name was erased and who is **sealed on the island** | ✅ | 2026-10-14 | [Lore Bible §1](../02_Lore_Bible.md) | |
-| D1a | The god is a "third god" between the Northmen's gods and the Church of the One | Proposed | 2026-10-13 | [Scope S1](../00_Scope_Draft.md) | |
-| D2 | Tone: "grim but humane" (Vinland Saga-like) | Proposed | 2026-10-13 | [Scope S1](../00_Scope_Draft.md) | |
+| D1a | The god is a "third god" between the Northmen's gods and the Church of the One | ✅ | 2026-12-11 | [Scope S1](../00_Scope_Draft.md) | |
+| D2 | Tone: "grim but humane" (Vinland Saga-like) | ✅ | 2026-12-11 | [Scope S1](../00_Scope_Draft.md) | |
 | D3 | Setting: fictional world, heavily inspired by **Viking Age Europe** | ✅ | 2026-10-13 | [Scope S1, S2](../00_Scope_Draft.md) | |
 | D4 | The god communicates only through **ambiguous signs and dreams**; incarnation and possession come later at high cost | ✅ | 2026-10-13 | [Scope §2, S3b](../00_Scope_Draft.md) | |
 | D5 | **Story campaign with endings**, then **sandbox** post-game | ✅ | 2026-10-13 | [Scope S3](../00_Scope_Draft.md) | |
@@ -22,7 +22,7 @@
 | D12 | MVP setting: **one mythical island**, Viking shipwreck survivors | ✅ | 2026-10-13 | [Scope §1b](../00_Scope_Draft.md) | |
 | D13 | Core mechanic: **prayers are quests** | ✅ | 2026-10-13 | [Scope §1b, §1](../00_Scope_Draft.md) | |
 | D14 | Player goal: **at least one believing survivor escapes** the island to spread the faith | ✅ | 2026-10-13 | [Scope §1b](../00_Scope_Draft.md) | |
-| D15 | Why the god wants escape: the god is bound to the island, and escaping faith frees it | Proposed | 2026-10-13 | [Scope §1b](../00_Scope_Draft.md) | |
+| D15 | Why the god wants escape: the god is bound to the island, and escaping faith frees it | ✅ | 2026-12-11 | [Scope §1b](../00_Scope_Draft.md) | |
 | D16 | Documentation language: plain English | ✅ | 2026-10-14 | [AGENTS.md](../../AGENTS.md) | |
 | D17 | `AGENTS.md` is the single agent-instruction file; `CLAUDE.md` only imports it | ✅ | 2026-10-14 | [AGENTS.md](../../AGENTS.md) | |
 | D18 | All work is done in **Claude Code only**; no Codex or other agents | ✅ | 2026-12-11 | [AGENTS.md](../../AGENTS.md) | |
@@ -31,6 +31,20 @@
 | D21 | The god has **amnesia**; memories return in fragments as the seal weakens | ✅ | 2026-12-11 | [Lore Bible §1, §4](../02_Lore_Bible.md) | |
 | D22 | The god is a god of **the sea** (the sea, storms, and the drowned) | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
 | D23 | Art style shortlist: (1) **grounded atmospheric 3D** (Manor Lords × Total War mood), confirmed by a look test in the vertical slice; (2) low-poly stylized 3D; (3) top-down pixel; all with 2D portraits | Proposed | 2026-12-11 | [01 Visual Options §D](../01_Visual_Style_Options.md) | |
+| D24 | The worshippers came to fear the god because it **demanded too much** (sacrifices, the drowned) | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
+| D25 | The ancient worshippers **split in two**: one group believed the god's demands were right, the other believed they were wrong. The opposition began with **a single person who started to question** | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
+| D26 | **The First Questioner** was a priest of the god who carried out the drownings, and is the central character of the ancient story | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
+| D27 | The First Questioner's view won over the priesthood **slowly and at great cost**, through a hard struggle full of unexpected events, during which they discovered a horrendous truth. Those priests sealed the god; the supporters were defeated or scattered, and their objects can become relics | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
+| D28 | **The horrendous truth:** the drowned were never set free; the god keeps their souls as part of itself (its strength and voice). The god's returning memories are partly theirs, and the last fragment is the First Questioner's, who died in the sealing and became part of the god | ✅ | 2026-12-11 | [Lore Bible §1, §4](../02_Lore_Bible.md) | |
+| D29 | **The ancient story** of the First Questioner in 7 beats: the drowning, doubt in secret, the chosen (by their parent, the high priest, out of real faith), the descent (the truth), the breaking (the parent dies defending the god), the last drowning (they knowingly give themselves to the sea and the god), aftermath (inscriptions and hidden relics) | ✅ | 2026-12-11 | [Lore Bible §4b](../02_Lore_Bible.md) | |
+| D30 | **The player is the First Questioner**, whose soul became the god's new mind; the old god was cruel and hungry (not canonically evil); the player's choices (what the god accepts and asks for) decide the god's nature | Proposed | 2026-12-11 | [Lore Bible §4c](../02_Lore_Bible.md) | |
+| D31 | **The sealing priests erased the god's name** in their warnings, so that no one could pray to it again (prayer gives the god power, 🔒 L3) | ✅ | 2026-12-11 | [Lore Bible §1](../02_Lore_Bible.md) | |
+| D32 | **The shipwreck crew** (about 12): main cast Signy (First Believer), Ulfar (Captain), Kolbeinn (Steersman), Eyvind (Young Raider), Brother Oswin (Monk), Aelfwyn (Hostage), Bersi (the Shadow, relic cult), the Hermit (name forgotten); plus about 4 supporting crew | Proposed | 2026-12-11 | [Lore Bible §5b](../02_Lore_Bible.md) | |
+| D33 | **The island:** a cold North Atlantic-style island about a day's walk around, with 9 places (Wreck Shore, Moor, Bog, Old Wood, Bird Cliffs, Ruined Settlement, Sea Cave, the Watch, the Warden's Waters); working names only; the wreck happens in late autumn | Proposed | 2026-12-11 | [Lore Bible §5c](../02_Lore_Bible.md) | |
+| D34 | **Island update:** the Tower (beacon-temple, later the seal's spine) on the Watch; the Underneath in four layers down to the Deep; the god's fog of war and other "feels bigger" rules; ships wreck because the god's hunger pulls them in and the seal stops them leaving; the Ship Graveyard with wreck goods; treasure gives Faith Points only as offerings; wrecks cannot replace the Old Wood; mainland hooks only | Proposed | 2026-12-11 | [Lore Bible §5c](../02_Lore_Bible.md) | |
+| D35 | **Ward stone positions:** Moor Ring (3 × 5%), Bog Stone (10%), Cliff Stone (10%), Settlement Stone (15%), Wood Stone (15%), Crown Stone on the Tower (25%), Sea Warden last 10%; start area outside every null zone | Proposed | 2026-12-11 | [Lore Bible §5c](../02_Lore_Bible.md) | |
+| D36 | **Consistency system:** a consistency check on every recorded change, a "Consistency watch" list in open-questions.md, and glossary sections refined in dependency order (Island Lore → God Mechanics → Game Design → Story and World → AI and Technical) | ✅ | 2026-12-11 | [AGENTS.md](../../AGENTS.md) | |
+| D37 | **Monsters and the God's Flesh (option A):** fleeing supporters carried a piece of the god's body off the island before the seal was complete; a secret sect in an Empire used it to make an army, turning a coastal region into the Land of Monsters; the monsters carry the god's hunger and wash up on the island (no one sends them); rare non-agent entities on the island, distinct from guardians; the Land of Monsters is the next major version's first goal | Proposed | 2026-12-11 | [Lore Bible §5d](../02_Lore_Bible.md) | |
 
 ## Lore Decisions (🔒 fixed truths)
 | ID | Fixed truth | Status | Date | Source |

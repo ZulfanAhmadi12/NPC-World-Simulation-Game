@@ -27,7 +27,7 @@
 | **Main cast** | The few characters who carry the main storyline, each with a defined role | First Believer, Skeptic Priest, Heir, Warrior, Outsider (the hermit) |
 | **Protagonist** | The central character of a story. In this game *every* NPC is the protagonist of their own personal story | — |
 | **Canon** | Everything officially true in the game's world | Everything in the lore bible marked ✅ or 🔒 |
-| **Tone** | The emotional feeling of the game | "Grim but humane" (proposed) |
+| **Tone** | The emotional feeling of the game | "Grim but humane" (decided, D2) |
 | **Theme** | The big question or idea the story explores | Violence vs. mercy; faith vs. truth |
 | **Act** | A large section of the story with its own goal | Act 1 "The Wreck" |
 | **Story beat** | One important event in the story. It has conditions that make it happen, but the details are flexible | "The first ward stone is toppled" |
@@ -79,12 +79,24 @@
 ## 5. Island Lore Terms
 | Term | Definition |
 |---|---|
-| **The Forgotten God** | The player. An old god of the sea, sealed on the island, whose name was erased. It has lost most of its memory |
+| **The Forgotten God** | The player. An old god of the sea, sealed on the island, whose name was erased by the sealing priests. It has lost most of its memory |
 | **The Seal** | The binding that keeps the god trapped on the island. Weakened but not broken |
+| **The First Questioner** | The ancient priest who carried out the drownings, then became the first to question the god's demands. The central character of the ancient story (D26) |
 | **The Sealer** | Whoever created the seal: the god's own ancient worshippers, whose priests sealed it with their lives (🔒 L6) |
 | **Remnant** | Anything the sealer left behind to maintain the seal |
 | **Ward Stone** | A carved standing stone that anchors the seal and creates a null zone |
+| **Crown stone** | [PROPOSAL] The last and strongest ward stone, on the island's highest hill (the Watch). See lore bible §5c |
+| **The Tower** | [PROPOSAL] The ancient stone beacon-temple on the Watch, later the spine of the seal, with the crown stone at its top. See lore bible §5c |
+| **The Underneath** | [PROPOSAL] The underground of the island in four layers: upper caves, the priests' catacombs, tidal passages, and the Deep |
+| **The Deep** | [PROPOSAL] The lowest layer of the Underneath, under the Tower's roots, where the god is bound |
+| **Ship Graveyard** | [PROPOSAL] The reef coast and tidal caves where wrecks of many ages lie. Source of wreck goods |
+| **Fog of war (god's)** | [PROPOSAL] The player cannot see inside null zones; the visible island grows as ward stones fall |
+| **Working name** | A place name used by the docs until play gives it a real one. The survivors may name places themselves |
 | **Guardian** | A bound creature or spirit that wakes when the seal is disturbed |
+| **Monster** | [PROPOSAL] A creature made from the God's Flesh in the Land of Monsters; carries the god's hunger and sometimes washes up on the island. Not a guardian. See lore bible §5d |
+| **God's Flesh** | [PROPOSAL] A piece of the god's body, carried off the island by fleeing supporters before the seal was complete; later used by a secret sect to make monsters |
+| **Land of Monsters** | [PROPOSAL] A coastal region of the Empire ruined by the sect's experiments; the nearest mainland coast to the island (next major version) |
+| **The Empire** | [PROPOSAL] A mainland empire where a secret sect experimented with the God's Flesh. Name and analog: open question Q21 |
 | **The Sea Warden** | The outermost layer of the seal: a sea beast or storm that blocks escape |
 | **Relic** | An object carrying the sealer's power. Can become the focus of a rival faith |
 | **Church of the One** | A fictional church based on Christianity, the faith of the southern kingdoms |
@@ -135,4 +147,6 @@
 | **AGENTS.md** | The root file with permanent instructions for every AI agent working on this project. `CLAUDE.md` only points to it |
 | **Decision log** | `docs/status/decision-log.md`: the canonical list of every decision (✅, Proposed, Superseded), with dates |
 | **Open questions** | `docs/status/open-questions.md`: every undecided [DECIDE] item, with a recommendation and where it lives |
+| **Consistency check** | The search every session runs before recording a change, to find clashes with 🔒 fixed truths, ✅ decisions, and the glossary (AGENTS.md, Consistency System) |
+| **Consistency watch** | The list of known clashes not yet fixed, in `docs/status/open-questions.md` (IDs C1, C2, …) |
 | **Current status** | `docs/status/current-status.md`: the current phase, recent work, and next actions. Read first in every session |
