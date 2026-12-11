@@ -133,6 +133,11 @@
 | **Quantization (e.g., 4-bit)** | Compressing a model so it fits in less VRAM, with a small quality loss |
 | **Fine-tuning / LoRA** | Training a model further on your own data. LoRA is a small, cheap form of fine-tuning |
 | **Verifier / Evaluator** | A program or model that scores outputs (e.g., "Is this NPC in character?") |
+| **Identity card** | The fixed, hand-written part of an agent: name, role, background, starting faith, traits, way of speaking (doc 04, §1.2) |
+| **Truth tier** | How an agent may know a piece of lore: **open** (anyone can know), **discoverable** (released only by a world event), **hidden** (never stated by any agent) (doc 04, §1.4) |
+| **Lore guard** | The check on story-relevant LLM outputs: no leaked hidden or unlearned truths, no contradiction of 🔒/✅ in narration. NPCs may still hold wrong beliefs (doc 04, §1.4) |
+| **Action vocabulary** | The fixed list of actions an LLM output may choose from (gather, build, pray, offer, talk, explore, rest, flee, …) (doc 04, §1.7) |
+| **Record and replay** | Logging every LLM output so a run can be replayed exactly from the seed plus the log (doc 04, §1.6) |
 
 ---
 

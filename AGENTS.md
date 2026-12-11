@@ -50,13 +50,14 @@ Use progressive disclosure: read [docs/status/current-status.md](docs/status/cur
 | [docs/00_Scope_Draft.md](docs/00_Scope_Draft.md) | Vision, USPs, island MVP, core loop, scope areas S1–S10, phases, feasibility questions | Gameplay, scope, phases, AI/tech planning |
 | [docs/01_Visual_Style_Options.md](docs/01_Visual_Style_Options.md) | Art style catalog, references, AI art pipeline | Visual or art tasks |
 | [docs/02_Lore_Bible.md](docs/02_Lore_Bible.md) | The seal, remnants, Faith × Seal progression, sealer options, act structure | Lore, story, world, characters |
+| [docs/04_AI_Agent_Architecture.md](docs/04_AI_Agent_Architecture.md) | Agent mind, truth tiers and lore guard, LLM gateway and budgets, Story Director, feasibility experiments | AI agents, LLM, technical |
 
 ### Reading routes by task
 | Task type | Read |
 |---|---|
 | Lore, story, characters | `02_Lore_Bible.md` + glossary sections 2 and 5 + scope section 1b and S3 |
 | Gameplay, mechanics, God's Shop | Scope sections 1b, 2, 3 (S3, S3b, S5, S7) + lore bible section 3 |
-| AI agents, LLM, technical | Scope S4, S4b, S8 + section 6 (feasibility questions) + glossary section 6 |
+| AI agents, LLM, technical | `04_AI_Agent_Architecture.md` + scope S4, S4b, S8 + section 6 (feasibility questions) + glossary section 6 |
 | Visuals, art | `01_Visual_Style_Options.md` + scope S6 |
 | Phases, planning, requirements | Scope sections 4, 5, 6 + `current-status.md` |
 | Any decision | `decision-log.md` + `open-questions.md` |

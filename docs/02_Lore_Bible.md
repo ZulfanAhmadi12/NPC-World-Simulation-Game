@@ -93,7 +93,7 @@ Decided 2026-12-11 (D29). This is the story of how the god came to be sealed. Th
 ---
 
 ## 4c. The Player's Identity ✅
-Owner's idea, decided 2026-12-11 (D30). This is the **top hidden truth**: the AI agents must never reveal it before the last memory fragment.
+Owner's idea, decided 2026-12-11 (D30). This is the **top hidden truth**. It is **for the player only**: no NPC ever learns it; the player sees it in the last memory fragment ([doc 04 §1.4](04_AI_Agent_Architecture.md), D43).
 
 - **The player is the First Questioner.** Over the centuries inside the god, the soul of the one who questioned (beat 6 in section 4b) became the god's new mind. The player does not know this at the start (amnesia, D21).
 - **The old god is still underneath.** Its hunger remains as a pull and a temptation, not as a second voice the player hears.

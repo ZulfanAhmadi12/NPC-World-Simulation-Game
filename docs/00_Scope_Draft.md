@@ -218,6 +218,8 @@ This is the hardest design problem. **Autonomous agents and a scripted plot pull
 ### S4. NPC AI Agents (key technical risk)
 **Goal:** Each NPC has its own agent. Start with a few NPCs. The agents should be self-improving.
 
+**Detailed design:** [04_AI_Agent_Architecture.md](04_AI_Agent_Architecture.md) (in progress). This section stays the short summary.
+
 **[PROPOSAL] Hybrid architecture.** A pure LLM for every action is too slow and expensive.
 
 | Layer | Tech | Runs | Handles |

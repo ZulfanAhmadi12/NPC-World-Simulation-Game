@@ -8,7 +8,7 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 
 | ID | Clash | Where | Suggested fix |
 |---|---|---|---|
-| — | None open. (C1–C4 fixed 2026-12-11) | — | — |
+| C5 | Scope §5, Phase 1 says "1 small **village**", from the old setting. The MVP is the island (D12) | [Scope §5](../00_Scope_Draft.md) | Reword Phase 1 to the island and the crew (about 12 agents) |
 
 ## Lore and story
 | ID | Question | Recommendation | Source |
