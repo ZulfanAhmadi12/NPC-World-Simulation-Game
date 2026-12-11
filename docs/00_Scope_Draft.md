@@ -360,9 +360,9 @@ For MVP-01: **placeholder or debug visuals only.** Art style should not block th
 
 | Phase | Name | Goal | Exit criteria |
 |---|---|---|---|
-| **0** | Feasibility study | Prove the risky parts work | Answers on LLM cost, latency, and quality; agent architecture chosen; engine chosen |
-| **0.5** | Headless sim (MVP-01a) | Simulation + agents with **no graphics**: text log and a simple 2D debug map. Uses your programming strength and avoids learning a game engine too early. | 3 agent NPCs live for 7 in-game days; prayers → FP → 1 miracle; readable chronicle log |
-| **1** | Tech prototype ("Ant farm", MVP-01b) | 1 small village, **3–5 LLM agents** + 10–20 simple NPCs, needs and jobs, resources regrow, NPCs pray → FP → **3 shop items** (rain, heal, dream) | Watching for 30 minutes is interesting; a dream gets interpreted believably |
+| **0** | Feasibility study | Prove the risky parts work | Answers on LLM cost (an estimate; measured in 0.5), latency, and quality; agent architecture chosen (doc 04, ✅); experiment harness stack chosen (D50) |
+| **0.5** | Headless sim (MVP-01a) | Simulation + agents with **no graphics**: text log and a simple 2D debug map. Uses your programming strength and avoids learning a game engine too early. | 3 agent NPCs live for 7 in-game days; prayers → FP → 1 miracle; readable chronicle log; experiments E5–E8 run (doc 04 §4); **engine and game stack chosen** (Q8, Q9) |
+| **1** | Tech prototype ("Ant farm", MVP-01b) | **The island** with the shipwreck crew (about 12 full agents, Lore Bible §5b, D32, D43), needs and jobs, resources regrow, NPCs pray → FP → **3 shop items** (rain, heal, dream) | Watching for 30 minutes is interesting; a dream gets interpreted believably |
 | **2** | Story prototype | Story Director + 3 main characters + Act 1 beats; self-reflection memory | Act 1 completes in different ways across 3 playthroughs |
 | **3** | Vertical slice | Final art style, UI, NPC inspector, chronicle, 20–40 NPCs, polished 1 hour | Playable demo you could show publicly |
 | **4** | Content production | Full main story, more settlements, full shop, balance | Feature and content complete |
