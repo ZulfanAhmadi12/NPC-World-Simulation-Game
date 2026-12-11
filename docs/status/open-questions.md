@@ -9,6 +9,7 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 | ID | Clash | Where | Suggested fix |
 |---|---|---|---|
 | C5 | Scope §5, Phase 1 says "1 small **village**", from the old setting. The MVP is the island (D12) | [Scope §5](../00_Scope_Draft.md) | Reword Phase 1 to the island and the crew (about 12 agents) |
+| C6 | Scope §5, Phase 0 exit says "engine chosen", but D9 and Q8 say "decide the engine **after** the headless sim" (Phase 0.5) | [Scope §5](../00_Scope_Draft.md), decision D9 | Move "engine chosen" to the Phase 0.5 exit, or decide the engine in Phase 0. Recommendation: move it (the headless sim needs no engine) |
 
 ## Lore and story
 | ID | Question | Recommendation | Source |
@@ -22,7 +23,7 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 |---|---|---|---|
 | Q7 | Confirm the definition of "self-improving" (L1 in-world + L2 offline system) | Yes | [Scope S4b](../00_Scope_Draft.md), decision D7 |
 | Q8 | **Engine** | Godot; decide after the headless sim. Note: art style rank 1 (D23) favors Unreal; weigh both together | [Scope S8](../00_Scope_Draft.md), decision D9 |
-| Q9 | Language and stack for the headless sim (Phase 0.5) | Not yet discussed | [Scope §5](../00_Scope_Draft.md) |
+| Q9 | Language and tools for the **experiment harness** (needed now, to run experiments E1–E4) and the headless sim (Phase 0.5) | Yes, next | [Scope §5](../00_Scope_Draft.md), [04 AI Agent Architecture §4.1](../04_AI_Agent_Architecture.md) |
 | Q28 | **Length of an in-game day** in real minutes (cost and pacing assume about 20) | Later (game design) | [04 AI Agent Architecture §2.4](../04_AI_Agent_Architecture.md) |
 
 ## Visuals

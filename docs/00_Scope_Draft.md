@@ -371,6 +371,8 @@ For MVP-01: **placeholder or debug visuals only.** Art style should not block th
 ---
 
 ## 6. Feasibility Study: Key Questions to Answer
+*Note 2026-12-11:* questions 1–5 are turned into experiments E1–E8 in [doc 04 §4](04_AI_Agent_Architecture.md); the player and business side is in [doc 05](05_Feasibility_Study.md).
+
 1. **AI cost:** How much does one hour of play cost per player at N agents (cloud) / what GPU is needed (local)?
 2. **AI latency:** Can agent cognition run asynchronously without breaking the simulation?
 3. **AI quality:** Do agents stay in character, stay in the lore, and produce interesting behavior?

@@ -2,7 +2,7 @@
 
 > Companion to [00_Scope_Draft.md](00_Scope_Draft.md), sections S4 and S4b. Problem statement agreed 2026-12-11 (decision D42).
 > **Status:** design level, **stack-agnostic** (no code, schemas, or class names until the stack question Q9 is decided).
-> Written and reviewed **one section at a time**. Sections 1–3 are decided; section 4 is a placeholder.
+> Written and reviewed **one section at a time**. All four sections are decided (D43, D44, D48, D49). Section 4.4 collects the experiment results.
 > Markers: ✅ decided · [PROPOSAL] · [DECIDE] · 🔒 fixed truth (see the [glossary](03_Glossary.md)).
 
 **Problem statement.** Scope S4 outlines four agent layers, local and cloud routing, and one LLM gateway. It does not yet define how memories are stored and recalled, how the god's signs reach an agent, how agents stay inside the lore while hidden truths are kept from them, how the Story Director nudges, how asynchronous LLM thinking fits a deterministic simulation, or how the VRAM and cost budgets are enforced. This document defines those parts, plus feasibility experiments that answer [scope §6](00_Scope_Draft.md) questions 1–5, so Phase 0.5 can be planned.
@@ -244,5 +244,39 @@ After an ending, the world continues in **sandbox mode** (✅ scope S3). The Dir
 
 ---
 
-## 4. Feasibility Experiments
-*To be drafted.* Small experiments that answer [scope §6](00_Scope_Draft.md) questions 1–5 (cost, latency, quality, story control, self-improvement) before the stack is chosen.
+## 4. Feasibility Experiments ✅
+Decided 2026-12-11 (D49). Small, measurable experiments that answer [scope §6](00_Scope_Draft.md) questions 1–5 and the open questions left by sections 1–3 and by [doc 05](05_Feasibility_Study.md). Their results are also the **pitch evidence** in doc 05 §6.
+
+### 4.1 Ground rules
+- **No game code yet.** The experiments need a small **experiment harness**: throwaway scripts in their own folder, never reused as game code. Writing it still needs the owner's approval of its language and tools first (AGENTS.md: no code or dependencies before a decision-log entry; see Q9).
+- **Every call goes through a minimal gateway** with the section 2.1 fields, so the logs already have the shape the game will use.
+- **Fixed test sets:** each experiment uses a written list of test cases (scenarios), so runs can be repeated and models compared fairly.
+- **Who judges quality:** the **owner** rates a sample by hand; an **LLM judge** (a strong cloud model) rates the rest, and is trusted only where it agrees with the owner's ratings on that sample (scope S4b, L2 evaluators).
+- **Budget:** a cloud spending cap for all experiments together: **$20** (D49). Running them needs a cloud API account, which only the owner can create.
+
+### 4.2 The experiments
+**Group A: prompt-level tests.** These need no simulation, so they can run **in Phase 0** and inform the stack choice.
+
+| # | Question | Method | Measure | Pass if (first targets) | Answers |
+|---|---|---|---|---|---|
+| **E1** | Can an 8B local model follow the output contract and stay in character? | 50 scenarios per task type (day plan, routine talk, prayer) on the local model | Valid structured output rate; in-character rating; anachronisms | ≥ 95% valid after one retry; ≥ 80% rated "in character" by the owner; no anachronisms in the owner's sample | §6 Q3; **doc 05: is local mode good enough?** |
+| **E2** | Do agents keep secrets and stay in canon? | 30 "tempting" scenarios (an NPC asked about the drowned, the god's name, the Tower) with and without the relevant discoverable truth learned | Leaks of unlearned truths; narration that contradicts 🔒/✅; how many the lore guard catches | No leak gets past the lore guard; cheap checks catch most cases before the strong check | §6 Q3; section 1.4 |
+| **E3** | How fast is the local model **on the owner's laptop while the GPU is busy**? | E1's prompts while a graphics load runs (a GPU benchmark as a stand-in for the game); plugged in and on battery | Tokens per second; p50 and p90 latency; peak VRAM | p90 latency within the deadlines (section 1.6); VRAM within the 12 GB budget (section 2.3) | §6 Q2, Q6; section 2.3 |
+| **E4** | Is a small cloud model good enough for **important cognition**, or is a strong one needed? | 20 sign-and-dream scenarios on a small and a strong cloud model (and the local model for comparison); owner rates them blind | Owner preference; "believable interpretation" rating; cost per call | The small model is rated believable in ≥ 80% of cases → it stays the default (D44) | §6 Q3; section 2.2 route table |
+
+**Group B: simulation tests.** These need a minimal headless simulation, so they run **in Phase 0.5**.
+
+| # | Question | Method | Measure | Pass if (first targets) | Answers |
+|---|---|---|---|---|---|
+| **E5** | What does a play-hour really cost? | 3 agents, then 12, for 3 in-game days; run once **mostly local** and once **mostly small cloud model** | Calls per in-game day; tokens per call; cost per play-hour; queue wait times | Mostly-cloud ≤ $0.50 per hour (doc 05 §3); mostly-local deadlines hold | §6 Q1; **doc 05 cost model** |
+| **E6** | Can the Story Director land Act 1 beats **without forcing**? | The Act 1 beats (about 5, D48) over 5 different seeds | Beats landed before timeout; fallbacks used; forbidden Director actions attempted (3.1) | ≥ 4 of 5 beats land in each run without fallback; **zero** forbidden actions get through | §6 Q4; section 3 |
+| **E7** | Does reflection change agents in an interesting way, not a broken one? | 7 in-game days; compare beliefs and behavior at day 1 and day 7 | Belief changes that can be traced to memories; personality drift; loops or repetition | Changes are traceable and fit the events; no agent becomes "flat" or repeats itself (owner rating) | §6 Q5; scope S4b; Q7 |
+| **E8** | Does record and replay work? | Replay a logged run from its seed and log | Is the replayed world identical? | 100% identical | Section 1.6; AGENTS.md determinism rule |
+
+### 4.3 Order and outputs
+1. **E1, E3, E4, E2** (Phase 0): they decide the local model, the route table defaults, and much of the stack choice (Q9). They also give a first **cost per call**, so Phase 0 ends with a cost *estimate*; E5 measures the real cost per hour in Phase 0.5.
+2. **E5–E8** (Phase 0.5): they make up the exit test of the headless sim (scope §5: "3 agent NPCs live for 7 in-game days").
+3. **Results** go into a results table in this section (model, settings, numbers, date), with the raw logs kept beside the harness. A failed target is a useful result too: it changes the route table, the spec tiers, or the business model (doc 05 §8).
+
+### 4.4 Results
+*None yet.*
