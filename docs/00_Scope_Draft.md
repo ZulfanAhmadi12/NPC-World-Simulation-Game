@@ -210,6 +210,7 @@ This is the hardest design problem. **Autonomous agents and a scripted plot pull
 
 ### S3b. Divine Incarnation and Possession (late-game feature)
 - **Animal possession:** Control a raven (scout, deliver signs), a wolf (protect or hunt), or a stag (lead hunters). Fits the Norse theme (Odin's ravens).
+  *Note 2026-12-11 (D52):* the Northmen's gods get **fictional analog names**, not the real Norse names, so the raven idea stays but "Odin" will be replaced by the analog god's name once it is decided.
 - **Human possession:** Highest cost. The NPC's agent is suspended. Afterwards, the NPC has a **memory gap**, and the agent must interpret it ("I was touched by a god" or "I was cursed"). Witnesses react, gossip, and may call it witchcraft.
 - **Avatar:** The god walks in a mortal body (endgame).
 - **Scope impact:** Needs a direct-control gameplay mode (movement, camera, interaction). That is a second game mode, so it is **planned for after the vertical slice**, not for MVP.

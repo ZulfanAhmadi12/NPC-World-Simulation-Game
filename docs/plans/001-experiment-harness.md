@@ -120,7 +120,7 @@ Patterns to reuse: the §2.1 request and result fields as the one data shape; py
 
 | # | Question (implementer) | Answer (planner with the user) |
 |---|---|---|
-| P1 | | |
+| P1 | Review 001-r1 finding 5: may the Northmen's gods use the real Norse names, or should the guard stop flagging them? | No. The gods use fictional analog names (D52). Keep Odin, Thor, Freyja, Loki, Valhalla and Asgard in the guard's real-name list. Finding 5 needs no code change. |
 
 ## QA results
 

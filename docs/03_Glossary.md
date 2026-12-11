@@ -105,7 +105,7 @@
 | **The Sea Warden** | The outermost layer of the seal: a sea beast or storm that blocks escape |
 | **Relic** | An object carrying the sealer's power. Can become the focus of a rival faith |
 | **Church of the One** | A fictional church based on Christianity, the faith of the southern kingdoms |
-| **Northmen** | The fictional Norse / Viking people |
+| **Northmen** | The fictional Norse / Viking people. Their gods use fictional analog names, not the real Norse names (D52) |
 
 ---
 
