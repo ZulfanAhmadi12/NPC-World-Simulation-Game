@@ -114,7 +114,7 @@
 |---|---|
 | **AI agent (NPC agent)** | The "mind" of an NPC: a program that perceives, remembers, plans, and decides what the NPC does. Uses an LLM for thinking |
 | **LLM (Large Language Model)** | The AI model that generates text and decisions (e.g., Claude, or a local model) |
-| **Local model** | An LLM running on your own GPU (RTX 5070 Ti, 12 GB). Free to run, lower quality |
+| **Local model** | An LLM running on your own GPU (RTX 5070 Ti laptop GPU, 12 GB). Free to run, lower quality |
 | **Cloud API** | An LLM running on a provider's servers (e.g., Claude API). Higher quality, costs money, needs internet |
 | **Hybrid** | Using both local and cloud models, each for different tasks |
 | **LLM gateway** | One piece of code that all LLM requests go through, so the backend (local or cloud) can be switched by configuration |
@@ -137,6 +137,9 @@
 | **Truth tier** | How an agent may know a piece of lore: **open** (anyone can know), **discoverable** (released only by a world event), **hidden** (never stated by any agent) (doc 04, §1.4) |
 | **Lore guard** | The check on story-relevant LLM outputs: no leaked hidden or unlearned truths, no contradiction of 🔒/✅ in narration. NPCs may still hold wrong beliefs (doc 04, §1.4) |
 | **Action vocabulary** | The fixed list of actions an LLM output may choose from (gather, build, pray, offer, talk, explore, rest, flee, …) (doc 04, §1.7) |
+| **Route table** | [PROPOSAL] The configuration that tells the LLM gateway which backend and model handle each task type, and what to fall back to (doc 04, §2.2) |
+| **Prompt caching** | [PROPOSAL] Reusing the unchanging start of a prompt (rules, lore, identity card) across calls, so they are cheaper and faster (doc 04, §2.1) |
+| **Budget cap** | [PROPOSAL] A per-session limit on cloud LLM spending; when reached, the gateway switches to local routes instead of stopping the game (doc 04, §2.4) |
 | **Record and replay** | Logging every LLM output so a run can be replayed exactly from the seed plus the log (doc 04, §1.6) |
 
 ---
@@ -150,6 +153,11 @@
 | **MVP (Minimum Viable Product)** | The smallest version that proves the idea. **MVP-01** = the personal-play island version |
 | **Prototype** | A rough build to test one idea |
 | **Vertical slice** | A small, polished part of the game that represents the final quality |
+| **Local mode** | The release mode where the AI runs on the player's own GPU: free to run, works offline (doc 05, §2) |
+| **Cloud mode** | The release mode where the AI runs through a cloud LLM, paid by the player through a subscription or credits (doc 05, §2) |
+| **Bring your own key** | A release option where the player enters their own LLM API key and pays the provider directly (doc 05, §2) |
+| **Live-generated content** | Steam's term for AI content created while the game is played. Needs disclosure and a description of guardrails (doc 05, §5) |
+| **Non-dilutive funding** | Money that does not cost ownership of the project: grants, credit programs (doc 05, §6) |
 | **Look test** | A small test scene built only to check an art style: does it look good, and does it fit the VRAM budget while the local LLM runs? Planned for the vertical slice phase |
 | **Placeholder art** | Temporary visuals used until the final art exists |
 | **Asset / Asset pack** | Ready-made art, sound, or models (often bought or free) |

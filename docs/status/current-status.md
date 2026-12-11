@@ -17,14 +17,16 @@
 ## In progress
 - Visual style: new shortlist rank 1 [PROPOSAL] "grounded atmospheric 3D" (D23), to be confirmed by a look test in the vertical slice
 - Lore bible: [PROPOSAL] monsters and the God's Flesh (§5d, D37) and why the mainland never reaches the island (D38), waiting for confirmation (Q22, Q23)
-- AI: agent architecture section 1, the agent mind, decided (doc 04, D43); sections 2–4 to draft
+- AI: agent architecture section 1, the agent mind, decided (doc 04, D43); [PROPOSAL] section 2, gateway and budgets (D44), waiting for review (Q26); GPU confirmed as a 12 GB laptop GPU (D45)
+- Business: feasibility study decided (doc 05, D47: local first, cloud optional; funding by stage); Q30 (country and company status) still open
 - Gameplay: [PROPOSAL] survival, settlement, and planning (scope §2, S7; D40), waiting for confirmation (Q24)
 - Lore bible: player identity (§4c, D30), shipwreck crew (§5b, D32) and island (§5c, D33–D35, D39, D41) decided 2026-12-11
 - Lore bible: core lore decided 2026-12-11 (sealer = the god's own worshippers 🔒 L6; amnesia D21; god of the sea D22; it demanded too much D24; the worshippers split D25; the First Questioner D26, D27; the horrendous truth D28; the ancient story D29; tone, third god and motive confirmed D2, D1a, D15; the name erased by the sealing priests D31)
 
 ## Next actions
 1. Consider splitting the lore bible into Lore / World / Story docs (glossary definitions).
-2. AI agent architecture ([04_AI_Agent_Architecture.md](../04_AI_Agent_Architecture.md)): draft section 2 (gateway, routing, budgets), section 3 (Story Director), section 4 (feasibility experiments). Also fix Consistency watch C5.
+2. AI agent architecture ([04_AI_Agent_Architecture.md](../04_AI_Agent_Architecture.md)): owner reviews section 2 (Q26); then draft section 3 (Story Director), section 4 (feasibility experiments). Also fix Consistency watch C5.
+3. Feasibility study ([05_Feasibility_Study.md](../05_Feasibility_Study.md)): owner answers Q30 (country and company status) to match funding programs. The section 4 experiments in doc 04 must also measure **local quality** and **cost per player-hour**: the business model depends on them.
 
 ## Needs manual verification
 None.

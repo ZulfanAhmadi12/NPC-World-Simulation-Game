@@ -248,7 +248,7 @@ Reference architecture: *Generative Agents* (Park et al., Stanford 2023) with me
 
 **✅ Decided: both (hybrid), built for MVP-01 = personal play only.**
 
-**Hardware:** RTX 5070 Ti, 12 GB VRAM.
+**Hardware:** RTX 5070 Ti **laptop GPU**, 12 GB VRAM (confirmed 2026-12-11, D45).
 - Local: an **8–14B-class model, 4-bit quantized**, served by llama.cpp, Ollama, or vLLM. Fits in roughly 6–10 GB.
 - ⚠️ **VRAM contention:** the game's rendering and the LLM share the same 12 GB. This favors a lightweight art style (see S6) and a smaller local model.
 - **[PROPOSAL] Routing:**
@@ -335,6 +335,7 @@ For MVP-01: **placeholder or debug visuals only.** Art style should not block th
 
 ### S9. Platform and Business
 **✅ Decided (D10):** MVP-01 is for the owner's personal play only.
+**Feasibility study:** [05_Feasibility_Study.md](05_Feasibility_Study.md) (delivery model decided: **local first, cloud optional**, D47).
 **Later (Q11):** PC (Steam) only? Offline required? Free, paid, or other? If you use a cloud LLM, who pays for tokens (built into the price, subscription, or bring your own API key)?
 
 ### S10. Production

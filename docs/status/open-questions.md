@@ -23,6 +23,8 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 | Q7 | Confirm the definition of "self-improving" (L1 in-world + L2 offline system) | Yes | [Scope S4b](../00_Scope_Draft.md), decision D7 |
 | Q8 | **Engine** | Godot; decide after the headless sim. Note: art style rank 1 (D23) favors Unreal; weigh both together | [Scope S8](../00_Scope_Draft.md), decision D9 |
 | Q9 | Language and stack for the headless sim (Phase 0.5) | Not yet discussed | [Scope §5](../00_Scope_Draft.md) |
+| Q26 | Confirm section 2 of the AI architecture: gateway, route table, VRAM and cost budgets | Yes, after your review | [04 AI Agent Architecture §2](../04_AI_Agent_Architecture.md), decision D44 |
+| Q28 | **Length of an in-game day** in real minutes (cost and pacing assume about 20) | Later (game design) | [04 AI Agent Architecture §2.4](../04_AI_Agent_Architecture.md) |
 
 ## Visuals
 | ID | Question | Recommendation | Source |
@@ -32,5 +34,6 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 ## Later (not needed for MVP-01)
 | ID | Question | Source |
 |---|---|---|
-| Q11 | Platform, pricing, and who pays for cloud LLM tokens at release | [Scope S9](../00_Scope_Draft.md) |
+| Q11 | Platform (Steam only?) and exact pricing at release; cloud mode as subscription or credits. Delivery model decided (D47) | [Scope S9](../00_Scope_Draft.md), [05 Feasibility Study §2](../05_Feasibility_Study.md) |
+| Q30 | Your country and company status (registered or planned), to match grants, funds, and credit programs. The answer can stay out of the docs | [05 Feasibility Study §6](../05_Feasibility_Study.md) |
 | Q21 | **Mainland cultures** introduced through wreck goods, including **the Empire**, its secret sect, and the Land of Monsters: fictional analog names, kingdoms, and trade (for the next major version) | [Lore Bible §5c, §5d](../02_Lore_Bible.md), decisions D34, D37 |

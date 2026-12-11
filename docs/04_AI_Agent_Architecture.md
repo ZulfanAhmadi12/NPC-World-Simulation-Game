@@ -2,7 +2,7 @@
 
 > Companion to [00_Scope_Draft.md](00_Scope_Draft.md), sections S4 and S4b. Problem statement agreed 2026-12-11 (decision D42).
 > **Status:** design level, **stack-agnostic** (no code, schemas, or class names until the stack question Q9 is decided).
-> Written and reviewed **one section at a time**. Section 1 is decided; sections 2–4 are placeholders.
+> Written and reviewed **one section at a time**. Section 1 is decided; section 2 is drafted; sections 3–4 are placeholders.
 > Markers: ✅ decided · [PROPOSAL] · [DECIDE] · 🔒 fixed truth (see the [glossary](03_Glossary.md)).
 
 **Problem statement.** Scope S4 outlines four agent layers, local and cloud routing, and one LLM gateway. It does not yet define how memories are stored and recalled, how the god's signs reach an agent, how agents stay inside the lore while hidden truths are kept from them, how the Story Director nudges, how asynchronous LLM thinking fits a deterministic simulation, or how the VRAM and cost budgets are enforced. This document defines those parts, plus feasibility experiments that answer [scope §6](00_Scope_Draft.md) questions 1–5, so Phase 0.5 can be planned.
@@ -80,12 +80,79 @@ When a check fails, the output is regenerated once; if it fails again, a safe fa
 
 ---
 
-## 2. LLM Gateway, Routing, and Budgets
-*To be drafted next.* Will cover: the gateway contract, local vs. cloud routing per task (refining scope S4), the VRAM budget next to the game, the cloud cost budget, queues and deadlines, and logging (tokens, latency, model, cost).
+## 2. LLM Gateway, Routing, and Budgets [PROPOSAL]
+Drafted 2026-12-11 (D44, proposed; open question Q26). Builds on section 1 and the ✅ hybrid decision in scope S4. Numbers are **first estimates** for the feasibility experiments (section 4) to check, not promises.
 
-**Research notes for this section (2026-12-11, to verify before deciding):**
+### 2.1 The gateway contract
+Every LLM call goes through the **LLM gateway** (AGENTS.md). Nothing else talks to a model.
+
+| A request carries | A result carries |
+|---|---|
+| **Task type** (2.2), agent, priority | The structured output (1.7), or a failure reason |
+| Prompt in two parts: a **stable prefix** (rules, lore, identity card) and a **changing part** (today's memories, the event) | Backend and model used |
+| The output structure to enforce | Tokens in, tokens out, tokens read from cache |
+| A **deadline** (1.6) | Latency, cost, retries, lore guard result |
+
+- **Routing is configuration**, not code: a **route table** maps each task type to a backend and model, plus a fallback.
+- The stable prefix always comes first and never changes between calls. That lets cloud **prompt caching** and local prompt reuse make repeated calls cheaper and faster.
+- **Logging:** every result is written to the record-and-replay log (1.6) with all the fields above. This log is the feasibility data (scope §6).
+- **Secrets:** API keys only in `.env`; the gateway never writes them to logs.
+
+### 2.2 Route table
+| Task type | Layer | Default route | Fallback |
+|---|---|---|---|
+| Day plan (any NPC) | Planning | Local | Rule-based default plan |
+| Routine cognition: small talk, routine prayers | Cognition | Local | Skip (NPC stays quiet) |
+| **Important cognition:** a sign or dream, a death, a discovery, a main-cast choice | Cognition | Cloud, small model | Local |
+| Nightly reflection | Reflection | Cloud, small model, **batched** at night | Local, next quiet moment |
+| Story Director decisions (section 3) | — | Cloud, strong model | Hold the beat until later |
+| Lore guard, strong check (1.4) | — | Cloud, small model | Cheap rule checks only, log a warning |
+| Chronicle entries (what the player reads) | — | Cloud, small model | Local |
+| **Offline** | All | Local for everything | Rules |
+
+"Small" and "strong" models are chosen in the experiments. Current examples (December 2026): Claude Haiku 5.5 (small) and Claude Sonnet 5.5 or Opus 5.5 (strong).
+
+### 2.3 VRAM budget (local model next to the game)
+**12 GB in total**: the owner's GPU is an RTX 5070 Ti **laptop GPU** (confirmed, D45).
+
+| Part | Budget | Note |
+|---|---|---|
+| The game (rendering) | ≤ 5 GB | A limit for the art style (scope S6) |
+| Local model weights | ~5 GB | An **8B-class model at 4-bit** (Q4_K_M is about 4.9 GB for Qwen3-8B) |
+| Model working memory (KV cache) | 1–2 GB | Keeps prompts at about 4,000–8,000 tokens; memory forgetting (1.3) keeps them short |
+| Safety margin (system, drivers) | ~1 GB | |
+
+- A **14B model (about 9 GB) does not fit next to the game.** It can still be tested in Phase 0.5, when there is no game running.
+- **Speed:** an 8B model at 4-bit is reported at roughly 90–120 tokens per second on the *desktop* RTX 5070 Ti (estimates, not our measurement). The **laptop GPU** has a lower power limit and slower memory, so expect clearly less; the experiments measure it. Plan with about **5–8 seconds** for a 300-token answer, and less while the game is rendering.
+- **Laptop limits:** heat and power. Long LLM bursts can slow the game, and the game runs slower on battery. Test while plugged in, and also once on battery.
+- **One GPU = one local request at a time.** Requests wait in a **priority queue**: crisis > important cognition > planning > routine cognition. Day plans are spread across the early morning instead of all at dawn.
+
+### 2.4 Cloud cost budget
+**Assumptions** (to measure): 12 agents; about 150 LLM calls per in-game day; about 2,000 tokens in and 300 tokens out per call; an in-game day lasts about 20 real minutes, so 3 in-game days per play hour.
+
+| If **every** call went to… | Cost per play hour (rough) |
+|---|---|
+| Claude Haiku 5.5 ($0.10 / $0.50 per million tokens in / out) | about **$0.16** |
+| Claude Sonnet 5.5 ($2 / $10) | about **$3.15** |
+| Claude Opus 5.5 ($4 / $20) | about **$6.30** |
+
+Prices: Anthropic API price list, cached 2026-11-03; verify before deciding. Thinking tokens are billed as output and are not included.
+
+- **Cost controls:** prompt caching of the stable prefix; **batch** processing for nightly reflection (cheaper, and reflection can wait); cheap rule checks before strong checks; short prompts through forgetting.
+- **Budget cap:** a per-session cloud limit set in configuration. When it is reached, the gateway **degrades** to local routes and logs it. The game never stops because of cost.
+- In MVP-01 only the owner plays, so the cost is the owner's own (scope S4). Who pays in a release is still open (Q11).
+
+### 2.5 What the experiments must answer
+1. Can an 8B local model follow the output contract (1.7) and stay in character well enough for routine tasks?
+2. Real tokens per call and calls per in-game day, and so the real cost per hour.
+3. Real local latency **while the game is rendering**, and whether the deadlines hold.
+4. Whether the small cloud model is good enough for important cognition, or a stronger one is needed.
+
+### 2.6 Sources (2026-12-11, to verify before deciding)
 - For 12 GB cards, guides recommend **14B-class models at 4-bit (Q4_K_M, about 9 GB)**, such as Qwen3-14B, or a **12B model** such as Gemma 4 12B for more headroom. On our card the game also needs VRAM, so an **8B-class** model may be the realistic local choice. Sources: [bestllmfor.com, 12 GB](https://bestllmfor.com/best/vram-12gb/), [runaihome.com, 12 GB in 2026](https://runaihome.com/blog/best-local-llm-12gb-vram-2026/), [SitePoint, local LLMs 2026](https://www.sitepoint.com/best-local-llm-models-2026/). Several of these guides contain errors; check model cards and test our own prompts.
 - **Structured output locally:** llama.cpp turns a JSON schema into a grammar (GBNF); Ollama accepts a JSON schema in its `format` parameter (since v0.5); vLLM supports structured outputs (since 0.8.5). Sources: [llama.cpp grammars README](https://raw.githubusercontent.com/ggml-org/llama.cpp/HEAD/grammars/README.md), [vLLM structured decoding](https://vllm.ai/blog/struct-decode-intro), [Red Hat on vLLM structured outputs](https://developers.redhat.com/articles/2025/06/03/structured-outputs-vllm-guiding-ai-responses).
+- **Speed and size of an 8B model on this card class:** [hardware-corner, RTX 5070 Ti](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-5070-ti/), [WillItRunAI](https://willitrunai.com/de/can-run/qwen-3-8b-on-rtx-5070-ti-16gb), [arXiv 2601.09527, LLMs on consumer Blackwell GPUs](https://arxiv.org/html/2601.09527). Mostly estimates; measure with our own prompts.
+- **Cloud prices:** Anthropic API price list (cached 2026-11-03).
 - **NPC agent research:** small local models with swappable memory for NPC dialogue ([arXiv 2511.10277](https://arxiv.org/abs/2511.10277v1)); a 2026 mapping study of LLM NPCs that flags latency, cost, and reliability as open problems ([arXiv 2611.05427](https://arxiv.org/pdf/2611.05427)); low-cost generative agents ([Lyfe Agents, arXiv 2310.02172](https://arxiv.org/pdf/2310.02172)).
 
 ---

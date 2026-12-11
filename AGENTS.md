@@ -15,7 +15,7 @@ This file is an **index and a set of guardrails** for the project, not a copy of
 | Current phase | **Phase 0: pre-production / feasibility.** Documentation only. **No code, no engine, no stack chosen yet.** |
 | First playable target | **MVP-01**: the island, played only by the owner (not released) |
 | Owner | Solo developer: programmer, planner, and writer. **Cannot draw.** New to game development |
-| Hardware | RTX 5070 Ti, **12 GB VRAM** (shared between the game and any local LLM) |
+| Hardware | RTX 5070 Ti **laptop GPU**, **12 GB VRAM** (shared between the game and any local LLM) |
 | Version control | git; integration branch `develop`, stable branch `main` (see [.claude/workflow.md](.claude/workflow.md)) |
 | Language | All docs in **plain, clear English**. The owner is a non-native speaker, so avoid idioms and dense jargon. Define new terms in the glossary |
 
@@ -51,6 +51,7 @@ Use progressive disclosure: read [docs/status/current-status.md](docs/status/cur
 | [docs/01_Visual_Style_Options.md](docs/01_Visual_Style_Options.md) | Art style catalog, references, AI art pipeline | Visual or art tasks |
 | [docs/02_Lore_Bible.md](docs/02_Lore_Bible.md) | The seal, remnants, Faith × Seal progression, sealer options, act structure | Lore, story, world, characters |
 | [docs/04_AI_Agent_Architecture.md](docs/04_AI_Agent_Architecture.md) | Agent mind, truth tiers and lore guard, LLM gateway and budgets, Story Director, feasibility experiments | AI agents, LLM, technical |
+| [docs/05_Feasibility_Study.md](docs/05_Feasibility_Study.md) | How players run the AI, cost per player, hardware, store rules, funding paths, comparable games | Business, release, funding, pitching |
 
 ### Reading routes by task
 | Task type | Read |
@@ -60,6 +61,7 @@ Use progressive disclosure: read [docs/status/current-status.md](docs/status/cur
 | AI agents, LLM, technical | `04_AI_Agent_Architecture.md` + scope S4, S4b, S8 + section 6 (feasibility questions) + glossary section 6 |
 | Visuals, art | `01_Visual_Style_Options.md` + scope S6 |
 | Phases, planning, requirements | Scope sections 4, 5, 6 + `current-status.md` |
+| Business, release, funding | `05_Feasibility_Study.md` + scope S9 + `04_AI_Agent_Architecture.md` §2 |
 | Any decision | `decision-log.md` + `open-questions.md` |
 
 Don't read every document for a small task. Large docs (the scope draft) should be read **by section**.
