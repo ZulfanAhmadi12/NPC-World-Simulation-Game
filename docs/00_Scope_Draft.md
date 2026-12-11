@@ -1,0 +1,351 @@
+# NPC World Simulation: Scope Draft (v0.1)
+
+> Status: **Draft for discussion.** This document sets the scope that the feasibility study will test.
+> After the study, each scope area (S1–S10) becomes its own requirements document.
+> Terms are defined in [03_Glossary.md](03_Glossary.md).
+> Items marked **[DECIDE]** need your decision. Items marked **[PROPOSAL]** are my suggestions; accept, change, or reject them.
+
+---
+
+## 1. Vision
+
+**One-line pitch:** You are a newly worshipped god watching over a medieval world. Every villager is living their own story. You can only act through the faith they give you, and every miracle has a price.
+
+### Design pillars (the rules every feature must follow)
+1. **Watch first, act second.** Most of the fun comes from watching NPC lives. Intervening should be rare, costly, and meaningful.
+2. **Every NPC is a protagonist.** Every NPC has a name, memories, goals, and relationships. The player can inspect them at any time.
+3. **Faith is the only currency.** The player gets power only from NPC prayers and offerings. If belief drops, the god gets weaker.
+4. **Interventions have consequences.** NPCs interpret miracles in their own way. They might misread them, fight over them, or build religions around them.
+5. **The story is guided, not forced.** A main storyline exists, but the people in it are autonomous agents. The story bends around their choices and yours.
+
+### Unique selling points [PROPOSAL, under discussion]
+What already exists: god games (Black & White, WorldBox), colony sims (RimWorld), and LLM-agent NPC experiments (Stanford Smallville, Altera's Project Sid, inZOI's Smart Zoi, Suck Up!). **None of them combine all of the following:**
+1. **Prayers are the quest system.** Every quest is a real prayer, generated from an NPC's actual situation ("Heal my son's fever," "Punish the man who stole my catch"). Answering, ignoring, or twisting a prayer is the gameplay. No quest is pre-written.
+2. **The religion is written by them.** You can't speak, only send signs. NPCs interpret your actions, form rituals, and write scripture. Rival sects split off from each other. The player watches their own mythology form, often wrongly.
+3. **A living story.** An AI Story Director builds the plot from what actually happened. It works inside a fixed, authored skeleton (lore truths, themes, possible endings) so the story stays coherent.
+4. **A survival game where you are not the survivor.** You are the god of the people who are trying to survive.
+
+---
+
+## 1b. MVP Setting: The Mythical Island ✅ DECIDED
+To limit scope, the MVP campaign takes place on **one mythical island** instead of a kingdom. "Prayers are quests" is adopted as the core mechanic.
+
+- **Premise:** A Norse longship is blown off course by a storm (like the voyage to Vinland). It carries raiders, captive thralls, a captured monk of the Church of the One, and a Saxon noble hostage. It wrecks on an island that is on no map.
+- **The island is the Forgotten God's prison or domain.** You were sealed there long ago. The survivors' desperate prayers wake you.
+- **Built-in conflict:** Different faiths and classes (masters and slaves, raiders and captives) must survive together.
+- **Survival creates prayer:** Hunger, cold, disease, beasts, and island spirits give natural reasons to pray.
+- **Small cast (8–15 people), so every NPC can be a full LLM agent.** This fits the 12 GB GPU and cloud budget.
+### Player goal ✅ DECIDED
+> **Get at least one believing survivor off the island to spread your faith.**
+
+**[PROPOSAL] Why the god wants this (lore tie):** The god is bound to the island. A believer who leaves carries a spark of the god's power with them. **Faith leaving the island is the god's only way out of the prison.** That gives the god a selfish motive alongside a caring one, which creates moral tension.
+
+**[PROPOSAL] Win and loss conditions:**
+| Outcome | Condition |
+|---|---|
+| **Loss** | Everyone dies, **or** only non-believers escape (the faith dies with the island) |
+| **Win** | At least one survivor with belief above a threshold leaves the island alive |
+| **Win quality (ending variants)** | Graded by (1) how many believers escape, (2) how strong their belief is, (3) **what doctrine they carry**, shaped by how you acted |
+
+**[PROPOSAL] Doctrine endings.** The *kind* of faith that reaches the mainland depends on your play:
+- **Gospel of Mercy:** You mostly healed, protected, and answered prayers kindly.
+- **Cult of Fear:** You ruled through wrath, curses, and punishment.
+- **Heresy / misread faith:** Your signs were badly misinterpreted, and they spread something you never meant.
+- **Prophet's faith:** One charismatic believer escaped, and the faith is about *them* more than you.
+- Each ending hands off to the post-MVP mainland campaign or sandbox, where the doctrine shapes how the world reacts.
+
+**Design implications (to define in requirements):**
+- **Escape is a progression path:** gather resources, learn shipbuilding or navigation, cooperate, and survive the sea.
+- **The island resists escape:** storms, a sea beast, and whatever force sealed the god (the main antagonist).
+- **Free will conflicts with the goal:** Some survivors may want to stay, may not believe, or may sabotage the escape. The god must persuade only through signs and interventions.
+- **Who escapes matters:** Saving the strongest believer, the most capable sailor, or the most loved person are different strategic choices.
+
+- **Other outcomes inside the story:** Survivors may also try to settle the island and found a new people, may die, or may uncover why the god was sealed. These must be reconciled with the player goal above.
+- **Expansion path:** The mainland (Viking Age Europe) becomes the post-MVP campaign or sandbox. The island is Act 1 of the larger game.
+- **References:** Lost (TV), Lord of the Flies, Robinson Crusoe, The Terror, Hell's Paradise (Jigokuraku); games: Frostpunk (society survival + laws), RimWorld, Don't Starve, The Forest, Valheim.
+
+---
+
+## 2. Core Gameplay Loop
+
+```
+NPCs live (needs, work, relationships, goals)
+        │
+        ▼
+NPCs face hardship / gratitude / fear ──► they PRAY or make OFFERINGS
+        │                                         │
+        │                                         ▼
+        │                               Player earns FAITH POINTS
+        │                                         │
+        │                                         ▼
+        │                             Player spends in GOD'S SHOP
+        │                          (miracle, blessing, curse, vision…)
+        │                                         │
+        ▼                                         ▼
+NPCs perceive the intervention ◄──────── World state changes
+        │
+        ▼
+NPCs remember, interpret, gossip ──► belief grows/shrinks/splits ──► (loop)
+```
+
+**[PROPOSAL] Faith economy has two layers:**
+- **Faith Points (FP):** spendable currency earned from prayers and offerings.
+- **Belief level** (per NPC and per settlement): how strongly people believe. Higher belief means more frequent prayers and better FP income. Ignoring prayers or doing harmful miracles can lower belief.
+
+**[PROPOSAL] God's Shop categories (detailed later):**
+| Category | Examples | Notes |
+|---|---|---|
+| Nature | Rain, good harvest, calm storm, drought | Indirect, low cost |
+| Blessings | Heal one NPC, fertility, courage, luck | Targets one NPC |
+| Communication | Dream/vision, omen, sign in the sky | **Key feature:** the only way to "talk" to NPCs, and the NPC agent interprets the message in its own way |
+| Wrath | Lightning, plague, curse | Raises fear and can raise belief, but has a moral and story cost |
+| Divine rules | Commandments, sacred sites, chosen prophet | Long-term and expensive |
+| **Incarnation** *(late game)* | Possess an animal (raven, wolf, stag) or, at highest cost, a human; or take on an avatar body | Very expensive. The player directly controls a creature for a limited time. See S3b. |
+
+**✅ Decided (D4):** The god communicates **only through ambiguous signs and dreams** (later also possession; see S3b). NPCs misreading a sign creates drama, and it is a natural fit for LLM agents.
+
+---
+
+## 3. Scope Areas
+
+### S1. Lore
+**Questions to answer:** Who is the god? Why is the god weak? Why does faith matter? Are there other gods?
+
+**[PROPOSAL] Three lore directions to choose from:**
+
+| Option | Premise | Strength |
+|---|---|---|
+| **A. The Forgotten God** | You are an old god whose name was erased. A desperate village prays to "whoever is listening," and you wake up. | A natural tutorial: you start with one believer. Ties into a mystery storyline about why you were forgotten. |
+| **B. The Newborn God** | Gods are born from collective belief. The villagers' shared hope created you. | A strong theme: you exist because they believe in you. If they stop believing, you die. |
+| **C. Rival Pantheon** | Several gods compete for worshippers through the same faith economy. An established church serves a rival (AI) god. | Built-in conflict and a clear antagonist. Adds an AI-god system, so scope is larger. |
+
+My recommendation: **A + elements of C later.** Start with the Forgotten God. Introduce an established rival church as a story antagonist (no AI god player in the early phases).
+
+**✅ Setting decided:** A fictional world heavily inspired by the **European Viking Age (~late 8th–11th century)**: the chaotic period when Norse raiders first reached the Christian kingdoms (references: *Vinland Saga*, *Vikings* with Ragnar Lothbrok).
+
+**[PROPOSAL] How the Forgotten God fits this setting:**
+- Two living faiths collide: the **Northmen's old gods** (raiders) and the **Church of the One** (a fictional analog of the Christian church in the southern kingdoms).
+- **The player is a third, older god.** Both faiths have buried or absorbed this god (an old pre-Norse, pre-Church land spirit of the valley). Chaos, fear, and war make people desperate enough to pray to *anyone*, and that wakes you.
+- The main mystery (the Outsider's arc): who erased your name, and why? Both rival faiths may have a reason to keep it buried.
+- Using fictional analogs instead of real religions keeps creative freedom and avoids depicting real faiths directly.
+
+**Deliverable for this scope:** Lore bible (cosmology, history timeline, religion, the god's identity, tone). **In progress:** [02_Lore_Bible.md](02_Lore_Bible.md) (the seal, the sealer's remnants, Faith × Seal progression).
+
+**[DECIDE]** Tone. My recommendation: **"Grim but humane"**, like *Vinland Saga*. The world is brutal and violent, but the story asks whether people can choose something better, and the player's god is part of that question.
+
+---
+
+### S2. World Building
+**[PROPOSAL] Start small and expand:**
+- **Phase scale 1:** One valley, one village (~20–40 NPCs), with forest, river, fields, and a mine.
+- **Phase scale 2:** 2–3 settlements plus a castle or keep, trade routes, and political tension.
+- **Phase scale 3:** A region with a kingdom, rival church, and wars.
+
+**Systems the world needs (to be scoped individually):**
+- Geography and map (handmade first, procedural later?)
+- Time: day/night, seasons, years, aging, birth and death
+- Economy: jobs, production, trade, scarcity
+- Social structure: families, classes (serf, craftsman, noble, clergy), factions
+- Religion: the player's emerging faith vs. existing institutions
+- Culture: names, customs, festivals, superstitions
+
+**✅ Decided:** Fictional, heavily inspired by Viking Age Europe. Suggested starting map: one coastal valley village in a southern kingdom (Anglo-Saxon or Frankish analog), where Norse raiders arrive in Act 1.
+
+---
+
+### S3. Narrative: Main Storyline and Emergent Stories
+This is the hardest design problem. **Autonomous agents and a scripted plot pull in opposite directions.** If NPCs truly decide for themselves, they will not follow a script.
+
+**[PROPOSAL] Solution: a "Story Director" with soft beats**
+- The main storyline is a set of **story beats** (key events), not fixed scenes.
+- Each beat has **preconditions** (world state, character state) and **goals that are injected** into key characters' agents. For example, the Heir now wants to claim the throne.
+- Agents pursue those goals in their own way. The Director watches, nudges (events, encounters), and adapts with branches or fallbacks if a key character dies or refuses.
+- Similar approaches: RimWorld's storyteller AI, Left 4 Dead's AI Director, drama managers in interactive fiction research (Façade).
+
+**Two story layers:**
+| Layer | Who | Authored? |
+|---|---|---|
+| Main storyline | 4–6 key characters | Authored beats, flexible execution |
+| Personal stories | Every other NPC | Fully emergent (from goals, needs, relationships) |
+
+**[PROPOSAL] Starting ensemble of main characters (each with a role in the plot):**
+| Role | Archetype | Narrative function |
+|---|---|---|
+| **The First Believer** | A peasant girl or widow who prays first | Your link to the world; possible prophet |
+| **The Skeptic Priest** | Priest of the established church | Antagonist or eventual convert; represents institutional faith |
+| **The Heir** | Disinherited noble's son or daughter | Political plot; could become a holy king or a tyrant |
+| **The Warrior** | Veteran soldier or knight | Brings conflict and crusade or protection |
+| **The Outsider** | Traveling merchant, scholar, or witch | Carries the lore mystery (why the god was forgotten) |
+| **The Shadow** *(later)* | Leader of a heretical cult that worships *you* wrongly | Shows how your miracles get twisted |
+
+**Deliverables:** Story outline (acts and beats), character sheets, branching map, endings.
+
+**✅ Decided:** Story campaign with endings. After the campaign finishes, the same world continues in **sandbox mode** (post-game).
+
+### S3b. Divine Incarnation and Possession (late-game feature)
+- **Animal possession:** Control a raven (scout, deliver signs), a wolf (protect or hunt), or a stag (lead hunters). Fits the Norse theme (Odin's ravens).
+- **Human possession:** Highest cost. The NPC's agent is suspended. Afterwards, the NPC has a **memory gap**, and the agent must interpret it ("I was touched by a god" or "I was cursed"). Witnesses react, gossip, and may call it witchcraft.
+- **Avatar:** The god walks in a mortal body (endgame).
+- **Scope impact:** Needs a direct-control gameplay mode (movement, camera, interaction). That is a second game mode, so it is **planned for after the vertical slice**, not for MVP.
+
+---
+
+### S4. NPC AI Agents (key technical risk)
+**Goal:** Each NPC has its own agent. Start with a few NPCs. The agents should be self-improving.
+
+**[PROPOSAL] Hybrid architecture.** A pure LLM for every action is too slow and expensive.
+
+| Layer | Tech | Runs | Handles |
+|---|---|---|---|
+| **Reflex / Action** | Utility AI or GOAP / behavior trees | Every tick, locally, cheap | Walking, eating, working, sleeping, fleeing |
+| **Planning** | LLM | ~1x per in-game day per NPC | Daily plan, goal choice, reacting to big events |
+| **Cognition** | LLM | On event | Dialogue, prayers, interpreting miracles and dreams |
+| **Reflection** | LLM | Nightly or weekly | Summarizes memories into beliefs, updates personality and strategies |
+
+Reference architecture: *Generative Agents* (Park et al., Stanford 2023) with memory stream, retrieval, reflection, and planning.
+
+**What "self-improving" should mean (needs a precise definition):**
+| Meaning | Feasibility | Recommendation |
+|---|---|---|
+| Agent learns from its memories and changes beliefs or behavior (reflection, skill and strategy library, as in *Voyager*) | ✅ Feasible now | **Use this** |
+| Agent rewrites its own prompts or plans based on outcomes | ⚠️ Feasible, needs guardrails | Phase 2+ |
+| Model weights are fine-tuned on NPC experience | ❌ Not feasible per player at runtime | Out of scope |
+
+**Feasibility questions for the study:**
+- LLM hosting: **cloud API** (best quality, costs money per player, needs internet) vs **local model** (free per player, needs a good GPU, lower quality) vs a hybrid.
+- Cost model: tokens per NPC per in-game day × NPC count × play hours.
+- Latency: can the game keep running while agents "think"? (Yes, with async thinking. NPCs keep doing routine actions.)
+- Consistency: keeping NPCs in character and inside the lore (no anachronisms).
+- Save/load: agent memory must persist and be serializable.
+- How many full-LLM NPCs can run at once? Others could be "lightweight" NPCs that are only promoted to full agents when relevant (**LOD for minds**).
+
+**✅ Decided: both (hybrid), built for MVP-01 = personal play only.**
+
+**Hardware:** RTX 5070 Ti, 12 GB VRAM.
+- Local: an **8–14B-class model, 4-bit quantized**, served by llama.cpp, Ollama, or vLLM. Fits in roughly 6–10 GB.
+- ⚠️ **VRAM contention:** the game's rendering and the LLM share the same 12 GB. This favors a lightweight art style (see S6) and a smaller local model.
+- **[PROPOSAL] Routing:**
+
+| Task | Where |
+|---|---|
+| Routine thoughts, small talk, prayers of background NPCs | Local model |
+| Main-character cognition, reflection, Story Director, dream interpretation | Cloud API (higher quality) |
+| Fallback when offline | Local model for everything (lower quality) |
+
+- A single **LLM gateway** interface in code means the backend can be switched per task by config.
+- Cost is only your own play time in MVP-01, so it is easy to measure, which feeds the feasibility study.
+
+### S4b. Two Levels of "Self-Improvement" (informed by Stanford CS329A)
+| Level | What improves | When | Techniques |
+|---|---|---|---|
+| **L1: In-world (NPC grows)** | An NPC's beliefs, skills, relationships, and strategies | At runtime, during play | Memory stream, reflection, skill or strategy library (Generative Agents, Voyager, MemGPT-style memory tiers) |
+| **L2: System (the AI framework improves)** | Prompts, agent workflows, the local model itself | At development time, offline | Evaluators or verifiers that score NPC believability and lore consistency; automated prompt and workflow search; LoRA fine-tuning of the local model on curated best NPC outputs (STaR-style self-training) |
+
+Design rule for L1: NPCs should **grow and change**, not become *optimal*. A perfectly efficient farmer is boring. Flaws, biases, and mistakes are features.
+
+---
+
+### S5. Non-Agent Entities (World Objects and Ecology)
+No LLM. Simple, rule-based, and cheap.
+| Type | Examples | Behavior |
+|---|---|---|
+| Resources | Trees, stone, ore, herbs, water | Deplete when harvested, regrow over time (trees regrow, ore does not or does slowly) |
+| Crops | Wheat, barley, vegetables | Planted → growth stages by season → harvest; affected by weather and your miracles |
+| Animals (wild) | Deer, boar, rabbits, wolves | Simple state machine (wander, flee, hunt); population spawns and reproduces; predator–prey balance |
+| Animals (domestic) | Chickens, sheep, cows, horses | Owned, bred, produce goods |
+| Items | Food, tools, goods, offerings | Inventory and economy objects |
+
+**[PROPOSAL]** Use **ecological spawning** (populations that reproduce and can go extinct when overhunted) instead of fixed spawn points. That fits "similar to real life" and creates natural hardship, which leads to prayer.
+
+---
+
+### S6. Visuals and Art Direction
+God-view games need a camera that sees many NPCs at once and still shows individual emotion.
+
+| Option | Look | Pros | Cons | References |
+|---|---|---|---|---|
+| **2D top-down pixel art** | Cozy and readable | Cheapest to produce, many asset packs, easy for a small team | Less "epic god" feeling | Stardew Valley, RimWorld-ish |
+| **2D isometric** | Classic sim | Depth, strong god-view feel | Art cost is higher (directional sprites) | Age of Empires II, Banished |
+| **Low-poly 3D** | Clean and stylized | Free camera zoom and rotation, scalable | Animation and rigging cost | Townscaper, Going Medieval, Kingdoms and Castles |
+| **Stylized 3D (JRPG or anime)** | Expressive characters | Strong character identity, which matters for the main cast | Highest art cost | Dragon Quest XI, Ni no Kuni |
+
+**Character style options:** chibi or JRPG (big heads, expressive, readable from far away) vs cartoonish (Western, exaggerated) vs semi-realistic.
+
+**Full option catalog with game references:** see [01_Visual_Style_Options.md](01_Visual_Style_Options.md).
+
+**Constraints:** solo developer who can't draw, 12 GB VRAM shared with the LLM, Viking Age setting.
+
+**[PROPOSAL]** Shortlist for a later mock-up:
+1. **Low-poly stylized 3D** (Northgard, Bad North, Valheim mood) using ready-made asset packs.
+2. **Top-down pixel art** (WorldBox, Stardew Valley, Songs of Syx) using ready-made sprite packs.
+In both cases, use **2D illustrated portraits** for the main cast in dialogue and the NPC inspector.
+
+For MVP-01: **placeholder or debug visuals only.** Art style should not block the AI and simulation feasibility test.
+
+**[DECIDE]** Art style (pick 1–2 to mock up in the vertical slice).
+
+---
+
+### S7. Player Experience and UI
+- God camera: zoom from world view down to an individual NPC.
+- **NPC inspector:** see an NPC's thoughts, memories, relationships, goals, and prayers. This is your main window into the agent AI, so it is a core feature.
+- Prayer feed: incoming prayers and offerings as a feed or notifications.
+- God's Shop UI.
+- Chronicle or history log: an auto-written "holy book" of what happened (LLM-generated).
+- Time controls: pause, 1x, fast forward.
+
+### S8. Technology Stack (to evaluate in feasibility)
+- **Engine:** Godot (free, light, good for 2D and stylized 3D) vs Unity (mature, big asset store) vs Unreal (overkill unless you want high-end 3D).
+- **Agent runtime:** inside the engine, or as a separate local service (for example a Python sidecar) the game talks to.
+- **LLM:** see S4.
+- **Data:** save format for world plus agent memory (SQLite or JSON), and a vector store for memory retrieval.
+
+### S9. Platform and Business
+**✅ Decided (D10):** MVP-01 is for the owner's personal play only.
+**Later (Q11):** PC (Steam) only? Offline required? Free, paid, or other? If you use a cloud LLM, who pays for tokens (built into the price, subscription, or bring your own API key)?
+
+### S10. Production
+**✅ Decided (D11):** Solo developer (programmer, planner, and writer; no art skills). No fixed timeline.
+
+---
+
+## 4. Explicitly OUT of Scope (for now)
+- Multiplayer or online features
+- Incarnation, possession, and direct control (planned for after the vertical slice, see S3b)
+- Fine-tuning model weights at runtime
+- Large world with hundreds of full-LLM agents
+- Fully procedural world generation (handmade map first)
+- Voice acting or LLM voice synthesis
+
+---
+
+## 5. Proposed Development Phases
+
+| Phase | Name | Goal | Exit criteria |
+|---|---|---|---|
+| **0** | Feasibility study | Prove the risky parts work | Answers on LLM cost, latency, and quality; agent architecture chosen; engine chosen |
+| **0.5** | Headless sim (MVP-01a) | Simulation + agents with **no graphics**: text log and a simple 2D debug map. Uses your programming strength and avoids learning a game engine too early. | 3 agent NPCs live for 7 in-game days; prayers → FP → 1 miracle; readable chronicle log |
+| **1** | Tech prototype ("Ant farm", MVP-01b) | 1 small village, **3–5 LLM agents** + 10–20 simple NPCs, needs and jobs, resources regrow, NPCs pray → FP → **3 shop items** (rain, heal, dream) | Watching for 30 minutes is interesting; a dream gets interpreted believably |
+| **2** | Story prototype | Story Director + 3 main characters + Act 1 beats; self-reflection memory | Act 1 completes in different ways across 3 playthroughs |
+| **3** | Vertical slice | Final art style, UI, NPC inspector, chronicle, 20–40 NPCs, polished 1 hour | Playable demo you could show publicly |
+| **4** | Content production | Full main story, more settlements, full shop, balance | Feature and content complete |
+| **5** | Alpha / beta / release | Testing, optimization, Steam page | Shipped |
+
+---
+
+## 6. Feasibility Study: Key Questions to Answer
+1. **AI cost:** How much does one hour of play cost per player at N agents (cloud) / what GPU is needed (local)?
+2. **AI latency:** Can agent cognition run asynchronously without breaking the simulation?
+3. **AI quality:** Do agents stay in character, stay in the lore, and produce interesting behavior?
+4. **Story control:** Can a Story Director reliably steer autonomous agents through beats?
+5. **Self-improvement:** Does reflection measurably change agent behavior over time in an interesting (not degenerate) way?
+6. **Performance:** How many NPCs (full and lightweight) at target FPS?
+7. **Production:** Can the chosen art style be produced with the available team and budget?
+8. **Market:** Comparable games (Black & White, Godus, RimWorld, WorldBox, Dwarf Fortress, recent LLM-agent games) and what makes this one different.
+
+---
+
+## 7. Decisions and Open Questions
+Decisions and open questions are no longer tracked here, so this doc can't drift from the canonical lists:
+- All decisions (D1, D2, …): [status/decision-log.md](status/decision-log.md)
+- All open questions: [status/open-questions.md](status/open-questions.md)

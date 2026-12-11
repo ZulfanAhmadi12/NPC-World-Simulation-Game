@@ -1,0 +1,137 @@
+# Glossary (v0.1)
+
+> Shared definitions for all project documents. When a document uses one of these terms, it means exactly what is written here.
+> If a term is missing or unclear, add it here first, then use it.
+
+---
+
+## 1. Document Markers
+| Marker | Meaning |
+|---|---|
+| ✅ **Decided** | Confirmed by the project owner. Change only on purpose |
+| **[PROPOSAL]** | A suggestion, not yet accepted |
+| **[DECIDE]** | An open question that needs the owner's decision |
+| 🔒 **Fixed truth** | Canon that can never be contradicted by anything, including the AI Story Director and NPC agents |
+
+---
+
+## 2. Story and World Terms
+| Term | Definition | Example in this game |
+|---|---|---|
+| **Lore** | The background truth of the world: history, myths, gods, past events, and secrets. True *before and outside* of what the player experiences. **Test:** it would still be true even if the player never started the game. | Who sealed the god and why; the ancient people of the island |
+| **Setting** | *Where* and *when* the game takes place | A mythical island in a fictional Viking Age world |
+| **World building** | The *process* of designing the world, and the systems that make it feel real: geography, cultures, religions, economy, ecology, rules of magic | The island's map; how Norse raiders think; how divine power works |
+| **Story / Plot** | The sequence of events that happens *during* the game | Shipwreck → finding the stones → learning the truth → escape |
+| **Narrative** | *How* the story is told to and experienced by the player | Prayers, NPC dialogue, inscriptions, the god's returning memories, the chronicle |
+| **Character** | A person in the world, with a personality, goals, memories, and relationships | The First Believer, the monk, the hermit |
+| **Main cast** | The few characters who carry the main storyline, each with a defined role | First Believer, Skeptic Priest, Heir, Warrior, Outsider (the hermit) |
+| **Protagonist** | The central character of a story. In this game *every* NPC is the protagonist of their own personal story | — |
+| **Canon** | Everything officially true in the game's world | Everything in the lore bible marked ✅ or 🔒 |
+| **Tone** | The emotional feeling of the game | "Grim but humane" (proposed) |
+| **Theme** | The big question or idea the story explores | Violence vs. mercy; faith vs. truth |
+| **Act** | A large section of the story with its own goal | Act 1 "The Wreck" |
+| **Story beat** | One important event in the story. It has conditions that make it happen, but the details are flexible | "The first ward stone is toppled" |
+| **Arc** | How a character changes over the course of the story | The monk going from skeptic to believer, or to enemy |
+| **Story skeleton** | The parts of the story written by hand: acts, fixed truths, themes, possible endings. The AI fills in everything else | — |
+| **Main storyline** | The authored story (acts + beats) involving the main cast | Escape from the island and the mystery of the seal |
+| **Personal story** | An emergent story of an individual NPC, not authored | A fisherman's feud with his neighbor |
+| **Emergent** | Not scripted; it arises from systems and agents interacting | A sect forming because NPCs misread a lightning strike |
+| **Doctrine** | The beliefs and rules of the faith that NPCs build around the god | "The god punishes thieves" |
+
+---
+
+## 3. Game Design Terms
+| Term | Definition |
+|---|---|
+| **Core loop** | The main repeating cycle of play: NPCs live → pray → Faith Points → God's Shop → intervention → NPCs react |
+| **Mechanic** | A single rule or system the player interacts with (e.g., prayers as quests) |
+| **Design pillar** | A guiding rule that every feature must respect (see the scope doc, section 1) |
+| **USP (Unique Selling Point)** | What makes the game different from every other game |
+| **Campaign** | The story mode, with a beginning, acts, and endings |
+| **Sandbox** | Open-ended play with no required story. Here it is available after the campaign ends |
+| **Win condition / Loss condition** | What makes the player succeed or fail. Win: at least one believer escapes the island |
+| **Ending** | The final outcome. In this game, graded by how many believers escape and what doctrine they carry |
+| **Progression** | How the player's abilities grow over time. Here: Faith Points × Seal Integrity |
+| **NPC (Non-Player Character)** | Any character not controlled by the player. Here, all people in the world |
+| **Non-agent entity** | Anything in the world without an AI agent: resources, crops, animals, items. Runs on simple rules |
+| **Spawning / regrowth** | How non-agent entities appear or come back (e.g., animal populations breeding, trees regrowing) |
+
+---
+
+## 4. God Mechanics Terms
+| Term | Definition |
+|---|---|
+| **God / Player** | The same thing. The player plays as the Forgotten God |
+| **Prayer** | An NPC's request or thanks to the god, generated from the NPC's real situation. **Prayers are quests** |
+| **Offering** | Something an NPC gives to the god (food, items, rituals). Gives Faith Points |
+| **Faith Points (FP)** | The god's spendable currency, earned from prayers and offerings |
+| **Belief level** | How strongly an NPC (or the group) believes in the god. Affects FP income and endings |
+| **Seal Integrity** | How intact the god's prison still is (100% = fully sealed). Limits *where* the god can act and *which* powers are unlocked |
+| **God's Shop** | The menu where the god spends FP on interventions |
+| **Intervention** | Any action the god takes in the world (miracle, sign, blessing, curse, possession) |
+| **Sign / Omen** | An ambiguous message from the god (a dream, a bird, weather). NPCs must interpret it. The god cannot speak directly |
+| **Miracle** | An intervention with a visible physical effect (healing, a storm) |
+| **Possession / Incarnation** | The god directly controls an animal or human for a limited time. Late game, very expensive |
+| **Null zone** | An area near an intact ward stone where the god cannot intervene |
+
+---
+
+## 5. Island Lore Terms
+| Term | Definition |
+|---|---|
+| **The Forgotten God** | The player. An old god sealed on the island, whose name was erased |
+| **The Seal** | The binding that keeps the god trapped on the island. Weakened but not broken |
+| **The Sealer** | Whoever created the seal. Identity: [DECIDE] |
+| **Remnant** | Anything the sealer left behind to maintain the seal |
+| **Ward Stone** | A carved standing stone that anchors the seal and creates a null zone |
+| **Guardian** | A bound creature or spirit that wakes when the seal is disturbed |
+| **The Sea Warden** | The outermost layer of the seal: a sea beast or storm that blocks escape |
+| **Relic** | An object carrying the sealer's power. Can become the focus of a rival faith |
+| **Church of the One** | A fictional church based on Christianity, the faith of the southern kingdoms |
+| **Northmen** | The fictional Norse / Viking people |
+
+---
+
+## 6. AI and Technical Terms
+| Term | Definition |
+|---|---|
+| **AI agent (NPC agent)** | The "mind" of an NPC: a program that perceives, remembers, plans, and decides what the NPC does. Uses an LLM for thinking |
+| **LLM (Large Language Model)** | The AI model that generates text and decisions (e.g., Claude, or a local model) |
+| **Local model** | An LLM running on your own GPU (RTX 5070 Ti, 12 GB). Free to run, lower quality |
+| **Cloud API** | An LLM running on a provider's servers (e.g., Claude API). Higher quality, costs money, needs internet |
+| **Hybrid** | Using both local and cloud models, each for different tasks |
+| **LLM gateway** | One piece of code that all LLM requests go through, so the backend (local or cloud) can be switched by configuration |
+| **Memory stream** | The list of everything an NPC has seen, done, and thought, with timestamps |
+| **Retrieval** | Choosing which memories are relevant to the current situation |
+| **Reflection** | The agent periodically summarizing memories into higher-level beliefs ("Bjorn cannot be trusted") |
+| **Planning** | The agent deciding its goals and schedule (e.g., once per in-game day) |
+| **Self-improvement, L1 (in-world)** | NPCs learn and change at runtime through memory and reflection. They grow; they do not become "optimal" |
+| **Self-improvement, L2 (system)** | The developer's offline process for improving prompts, workflows, and the local model using evaluators |
+| **Story Director** | An AI system that watches the simulation and steers the main storyline: it triggers beats, gives goals to the main cast, and adapts when things go off-plan |
+| **Utility AI / GOAP / Behavior tree** | Cheap, non-LLM methods for moment-to-moment actions (walk, eat, work, flee) |
+| **Mind LOD (level of detail)** | Giving full LLM thinking only to NPCs that currently matter; others use cheaper logic |
+| **Tick** | One step of the simulation update |
+| **Headless simulation** | Running the simulation with no graphics, only logs or a simple debug view |
+| **VRAM** | Memory on the graphics card. Shared between the game's graphics and a local LLM |
+| **Quantization (e.g., 4-bit)** | Compressing a model so it fits in less VRAM, with a small quality loss |
+| **Fine-tuning / LoRA** | Training a model further on your own data. LoRA is a small, cheap form of fine-tuning |
+| **Verifier / Evaluator** | A program or model that scores outputs (e.g., "Is this NPC in character?") |
+
+---
+
+## 7. Production Terms
+| Term | Definition |
+|---|---|
+| **Feasibility study** | Phase 0: testing whether the risky parts (AI cost, quality, performance) can work |
+| **Scope** | What is included in a phase or the project, and what is explicitly excluded |
+| **Requirements** | A precise description of what a feature must do. Written per scope area after the feasibility study |
+| **MVP (Minimum Viable Product)** | The smallest version that proves the idea. **MVP-01** = the personal-play island version |
+| **Prototype** | A rough build to test one idea |
+| **Vertical slice** | A small, polished part of the game that represents the final quality |
+| **Placeholder art** | Temporary visuals used until the final art exists |
+| **Asset / Asset pack** | Ready-made art, sound, or models (often bought or free) |
+| **Engine** | The software framework the game is built in (e.g., Godot, Unity) |
+| **AGENTS.md** | The root file with permanent instructions for every AI agent working on this project. `CLAUDE.md` only points to it |
+| **Decision log** | `docs/status/decision-log.md`: the canonical list of every decision (✅, Proposed, Superseded), with dates |
+| **Open questions** | `docs/status/open-questions.md`: every undecided [DECIDE] item, with a recommendation and where it lives |
+| **Current status** | `docs/status/current-status.md`: the current phase, recent work, and next actions. Read first in every session |
