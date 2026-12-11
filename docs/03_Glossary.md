@@ -137,6 +137,8 @@
 | **Truth tier** | How an agent may know a piece of lore: **open** (anyone can know), **discoverable** (released only by a world event), **hidden** (never stated by any agent) (doc 04, §1.4) |
 | **Lore guard** | The check on story-relevant LLM outputs: no leaked hidden or unlearned truths, no contradiction of 🔒/✅ in narration. NPCs may still hold wrong beliefs (doc 04, §1.4) |
 | **Action vocabulary** | The fixed list of actions an LLM output may choose from (gather, build, pray, offer, talk, explore, rest, flee, …) (doc 04, §1.7) |
+| **llama.cpp** | Free, open-source software that runs local LLMs on a GPU or CPU. Its server program is **llama-server**. Most local LLM tools are built on it (D50) |
+| **Mock backend** | [PROPOSAL] A fake model backend in the experiment harness that returns fixed outputs, so tests and dry runs need no server, account, or money (plan 001) |
 | **Experiment harness** | Throwaway scripts used only to run the feasibility experiments; never reused as game code (doc 04, §4.1) |
 | **Test set** | A fixed, written list of test scenarios, so experiment runs can be repeated and models compared fairly (doc 04, §4.1) |
 | **LLM judge** | A strong cloud model that rates outputs (a kind of evaluator), trusted only where it agrees with the owner's own ratings (doc 04, §4.1) |

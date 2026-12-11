@@ -17,6 +17,7 @@
 ## In progress
 - Visual style: new shortlist rank 1 [PROPOSAL] "grounded atmospheric 3D" (D23), to be confirmed by a look test in the vertical slice
 - Lore bible: [PROPOSAL] monsters and the God's Flesh (§5d, D37) and why the mainland never reaches the island (D38), waiting for confirmation (Q22, Q23)
+- Experiments: harness stack approved (D50); [plan 001](../plans/001-experiment-harness.md) (Group A harness, tier A) **Ready for implementation** (assumptions confirmed, D51)
 - AI: agent architecture section 1, the agent mind, decided (doc 04, D43); section 2, gateway and budgets, decided (D44); section 3, the Story Director, decided (D48); section 4, feasibility experiments, decided (D49); GPU confirmed as a 12 GB laptop GPU (D45)
 - Business: feasibility study decided (doc 05, D47: local first, cloud optional; funding by stage); Q30 (country and company status) still open
 - Gameplay: [PROPOSAL] survival, settlement, and planning (scope §2, S7; D40), waiting for confirmation (Q24)
@@ -25,7 +26,7 @@
 
 ## Next actions
 1. Consider splitting the lore bible into Lore / World / Story docs (glossary definitions).
-2. AI agent architecture ([04_AI_Agent_Architecture.md](../04_AI_Agent_Architecture.md)): all sections decided. Next: decide Q9 (language and tools for the experiment harness) so Group A (E1–E4) can run. Also fix Consistency watch C5 and C6.
+2. AI agent architecture ([04_AI_Agent_Architecture.md](../04_AI_Agent_Architecture.md)): all sections decided. Harness stack approved (D50). Next: implement plan 001 in an Opus implementer session (tier A); then plan 002, the full Group A runs. Owner: install llama.cpp, create an Anthropic account and key. Also fix Consistency watch C5 and C6.
 3. Feasibility study ([05_Feasibility_Study.md](../05_Feasibility_Study.md)): owner answers Q30 (country and company status) to match funding programs. The section 4 experiments in doc 04 must also measure **local quality** and **cost per player-hour**: the business model depends on them.
 
 ## Needs manual verification

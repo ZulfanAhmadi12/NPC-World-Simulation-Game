@@ -195,7 +195,7 @@ To be defined when the stack is chosen: tests, lint, verification gates, and the
 
 ## Commands
 
-**None yet.** Phase 0 is documentation only.
+**Experiment harness only** (D50): see [.claude/workflow.md](.claude/workflow.md) § Commands. The game itself has no commands yet; Phase 0 is still documentation plus throwaway experiments.
 When the stack is decided, add setup, run, test, and lint commands to [.claude/workflow.md](.claude/workflow.md) § Commands, with ports and environment variables.
 
 ---

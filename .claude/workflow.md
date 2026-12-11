@@ -71,6 +71,14 @@ A plan is tier A if it touches any of these. Everything else is tier B (or C for
 
 none until stack is chosen (Phase 0 is documentation only).
 
+Exception: the **experiment harness** stack is approved (D50: Python with uv, llama.cpp, Anthropic Python SDK, pydantic, python-dotenv). The game stack is still not chosen. Harness commands (plan 001; run from the repository root):
+
+- Setup: `uv sync --directory experiments`
+- Unit tests: `uv run --directory experiments python -m unittest discover -s tests`
+- Mock smoke run (no server, no account, no cost): `uv run --directory experiments python -m runners.e1 --backend mock --limit 3` (same for `runners.e2`, `runners.e3`, `runners.e4`)
+- Summary report: `uv run --directory experiments python -m runners.report`
+- Harness gate order: unit tests → mock smoke run. Real-backend runs need the owner (llama-server running; `ant auth login` or a key in `.env`).
+
 Gate order for implementer and QA: none until stack is chosen. For docs plans: every changed link resolves; glossary terms used; markers (✅ [PROPOSAL] [DECIDE] 🔒) unchanged without owner approval.
 
 ## Test isolation
