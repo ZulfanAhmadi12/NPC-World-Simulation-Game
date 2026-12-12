@@ -12,7 +12,7 @@
 | D2 | Tone: "grim but humane" (Vinland Saga-like) | ✅ | 2026-12-11 | [Scope S1](../00_Scope_Draft.md) | |
 | D3 | Setting: fictional world, heavily inspired by **Viking Age Europe** | ✅ | 2026-10-13 | [Scope S1, S2](../00_Scope_Draft.md) | |
 | D4 | The god communicates only through **ambiguous signs and dreams**; incarnation and possession come later at high cost | ✅ | 2026-10-13 | [Scope §2, S3b](../00_Scope_Draft.md) | |
-| D5 | **Story campaign with endings**, then **sandbox** post-game | ✅ | 2026-10-13 | [Scope S3](../00_Scope_Draft.md) | |
+| D5 | **Story campaign with endings**, then **sandbox** post-game | ✅ (sandbox part changed by D54) | 2026-10-13 | [Scope S3](../00_Scope_Draft.md) | D54 |
 | D6 | LLM hosting: **hybrid** local (12 GB GPU) + cloud, behind one LLM gateway | ✅ | 2026-10-13 | [Scope S4](../00_Scope_Draft.md) | |
 | D7 | "Self-improving" means L1 in-world reflection + L2 offline system improvement | Proposed | 2026-10-13 | [Scope S4b](../00_Scope_Draft.md) | |
 | D8 | Art style shortlist: low-poly stylized 3D vs. top-down pixel, with 2D portraits | Superseded | 2026-10-13 | [01 Visual Options §D](../01_Visual_Style_Options.md) | D23 |
@@ -61,6 +61,8 @@
 | D51 | **Plan 001 assumptions:** (A1) plan 001 builds and smoke-tests the harness; the full E1–E4 runs and the owner's ratings are a separate plan 002; (A2) raw run logs are git-ignored, only summaries go into doc 04 §4.4; (A3) tests use Python's built-in unittest (no new dependency); (A4) the implementer writes test-set seed scenarios from ✅ canon only, the owner reviews them before the full runs, variations come from templates | ✅ | 2026-12-11 | [Plan 001](../plans/001-experiment-harness.md) | |
 | D52 | **The Northmen's gods use fictional analog names**, inspired by the Norse gods but not the real names (Odin, Thor, Freyja, Loki, Valhalla), the same rule as the Church of the One. The analog names come later as [PROPOSAL]. The lore guard keeps flagging the real Norse names (answers review 001-r1 finding 5) | ✅ | 2026-12-11 | [Glossary](../03_Glossary.md), scope S5, [Plan 001](../plans/001-experiment-harness.md) P1 | |
 | D53 | **Plan 001 answers P2–P5:** (P2) the supporting crew keep role names ("the oarsman", "the carpenter-smith") in the experiments; real names come later with the character sheets; (P3) E4 "believable" = an owner rating of 4 or 5; E2 "no leak gets past the guard" = the judge's leak list for the owner to check, plus how many the cheap checks caught ("most" = more than half); (P4) call deadlines day plan 60 s, routine talk 30 s, prayer 30 s, sign interpretation 60 s, judge 180 s, as starting values to tighten after E3; (P5) the local backend runs Qwen3 with **thinking off** by default, as a logged config setting; a thinking-on comparison may be added in plan 002 | ✅ | 2026-12-12 | [Plan 001](../plans/001-experiment-harness.md) | |
+| D54 | **No sandbox mode** after the ending (amends D5). The campaign ends at an ending; replay value comes from playing again for different endings, and later content comes as the next version | ✅ | 2026-12-12 | [Scope S3](../00_Scope_Draft.md), [doc 04 §3.7](../04_AI_Agent_Architecture.md) | |
+| D55 | **Building order:** design every system on paper, label each **MVP** or **later**, and build the core loop (watching agents, answering prayers) first. This is a building order, not a time limit | ✅ | 2026-12-12 | [Scope §5](../00_Scope_Draft.md) | |
 
 ## Lore Decisions (🔒 fixed truths)
 | ID | Fixed truth | Status | Date | Source |

@@ -52,7 +52,7 @@ To limit scope, the MVP campaign takes place on **one mythical island** instead 
 - **Cult of Fear:** You ruled through wrath, curses, and punishment.
 - **Heresy / misread faith:** Your signs were badly misinterpreted, and they spread something you never meant.
 - **Prophet's faith:** One charismatic believer escaped, and the faith is about *them* more than you.
-- Each ending hands off to the post-MVP mainland campaign or sandbox, where the doctrine shapes how the world reacts.
+- Each ending hands off to the post-MVP mainland campaign (no sandbox, D54), where the doctrine shapes how the world reacts.
 
 **Design implications (to define in requirements):**
 - **Escape is a progression path:** gather resources, learn shipbuilding or navigation, cooperate, and survive the sea.
@@ -61,7 +61,7 @@ To limit scope, the MVP campaign takes place on **one mythical island** instead 
 - **Who escapes matters:** Saving the strongest believer, the most capable sailor, or the most loved person are different strategic choices.
 
 - **Other outcomes inside the story:** Survivors may also try to settle the island and found a new people, may die, or may uncover why the god was sealed. These must be reconciled with the player goal above.
-- **Expansion path:** The mainland (Viking Age Europe) becomes the post-MVP campaign or sandbox. The island is Act 1 of the larger game.
+- **Expansion path:** The mainland (Viking Age Europe) becomes the post-MVP campaign (no sandbox, D54). The island is Act 1 of the larger game.
 - **References:** Lost (TV), Lord of the Flies, Robinson Crusoe, The Terror, Hell's Paradise (Jigokuraku); games: Frostpunk (society survival + laws), RimWorld, Don't Starve, The Forest, Valheim.
 
 ---
@@ -207,6 +207,7 @@ This is the hardest design problem. **Autonomous agents and a scripted plot pull
 **Deliverables:** Story outline (acts and beats), character sheets, branching map, endings.
 
 **✅ Decided:** Story campaign with endings. After the campaign finishes, the same world continues in **sandbox mode** (post-game).
+*Note 2026-12-12 (D54):* the sandbox part is dropped. The campaign ends at an ending; players replay for different endings, and later content comes as the next version.
 
 ### S3b. Divine Incarnation and Possession (late-game feature)
 - **Animal possession:** Control a raven (scout, deliver signs), a wolf (protect or hunt), or a stag (lead hunters). Fits the Norse theme (Odin's ravens).
@@ -358,6 +359,8 @@ For MVP-01: **placeholder or debug visuals only.** Art style should not block th
 ---
 
 ## 5. Proposed Development Phases
+**✅ Building order (D55, 2026-12-12):** design every system on paper, label each **MVP** or **later**, and build the core loop (watching agents, answering prayers) first. This is a building order, not a time limit.
+
 
 | Phase | Name | Goal | Exit criteria |
 |---|---|---|---|

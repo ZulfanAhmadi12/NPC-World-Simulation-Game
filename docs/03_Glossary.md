@@ -48,7 +48,7 @@
 | **Design pillar** | A guiding rule that every feature must respect (see the scope doc, section 1) |
 | **USP (Unique Selling Point)** | What makes the game different from every other game |
 | **Campaign** | The story mode, with a beginning, acts, and endings |
-| **Sandbox** | Open-ended play with no required story. Here it is available after the campaign ends |
+| **Sandbox** | Open-ended play with no required story. Not part of this game: dropped by D54 (the campaign ends at an ending) |
 | **Win condition / Loss condition** | What makes the player succeed or fail. Win: at least one believer escapes the island |
 | **Ending** | The final outcome. In this game, graded by how many believers escape and what doctrine they carry |
 | **Progression** | How the player's abilities grow over time. Here: Faith Points × Seal Integrity |

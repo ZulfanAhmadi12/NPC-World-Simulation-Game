@@ -237,6 +237,7 @@ The Director gates the truth tiers from section 1.4 by **Seal Integrity** and **
 
 ### 3.7 After the campaign
 After an ending, the world continues in **sandbox mode** (✅ scope S3). The Director stops running authored beats and only keeps pacing and personal stories going.
+*Note 2026-12-12 (D54):* sandbox mode is dropped; the campaign ends at an ending, so the Director has no post-campaign role.
 
 ### 3.8 Open points
 - ✅ Start with **Act 1 only, about 5 beats**, for the story prototype (Phase 2) (D48). Later acts follow once Lore Bible §3 and §5 are decided.
