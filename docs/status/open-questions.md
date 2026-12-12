@@ -16,6 +16,12 @@ Clashes between documents that are found but not yet fixed (see the Consistency 
 | Q22 | Confirm the monsters and the God's Flesh (option A), and design the island monsters: what they look like and how often they arrive | Yes; keep them rare. Design after the island is polished | [Lore Bible §5d](../02_Lore_Bible.md), decision D37 |
 | Q23 | **When did the Land of Monsters form?** | Generations ago: old enough that the empty coast is normal and half-legend, recent enough that the Empire still remembers or hides the crime | [Lore Bible §5d](../02_Lore_Bible.md), decisions D37, D38 |
 | Q24 | Confirm survival, settlement, and planning (D40), including **"the god sees more of those who believe"**, which limits the NPC inspector for non-believers | Yes: it makes each new believer someone the player can finally understand | [Scope §2, S7](../00_Scope_Draft.md), decision D40 |
+| Q33 | **Name of the final battle** (working name "The Last Tide") | The Last Tide: sea imagery, and tides return like the god's power in the next version | [Scope §1b, Ending design](../00_Scope_Draft.md) |
+| Q34 | **The doctrine list** (the Deep, the Storm, the Tide, the Drowned, the Current, the Horizon) and the ending structure doctrine × fidelity × centre × survivors | Approve the structure; keep all six, with the Horizon rare and hidden | [Scope §1b, Ending design](../00_Scope_Draft.md) |
+| Q35 | **Final battle rules:** what a phase is, how the three forces combine, and how many LLM calls the climax needs (latency, E3) | Design with Act 4; measure in Phase 0.5 | [Scope §1b, Ending design](../00_Scope_Draft.md) |
+| Q36 | **MVP or later** label for each supporting system (skill lines, bonds, communication steps, trials, ledger) | Ledger, skill lines, bonds and dreams in the MVP; divination and Seer later | [Scope §1b, Ending design](../00_Scope_Draft.md), D55 |
+| Q37 | Rules for **Revive, Descent and the prophet** | Decide with Acts 2 and 4 | [Scope §1b, Ending design](../00_Scope_Draft.md) |
+| Q38 | Can a local 8B model keep a **sacred dialect** (remember what past signs meant across days)? | Add a small test to plan 002 or Phase 0.5 | [Scope §1b, Ending design](../00_Scope_Draft.md), [doc 04 §4](../04_AI_Agent_Architecture.md) |
 
 ## AI and technical
 | ID | Question | Recommendation | Source |

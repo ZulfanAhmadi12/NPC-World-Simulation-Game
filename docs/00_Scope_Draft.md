@@ -54,6 +54,58 @@ To limit scope, the MVP campaign takes place on **one mythical island** instead 
 - **Prophet's faith:** One charismatic believer escaped, and the faith is about *them* more than you.
 - Each ending hands off to the post-MVP mainland campaign (no sandbox, D54), where the doctrine shapes how the world reacts.
 
+**[PROPOSAL] Ending design (2026-12-12).** Drafted with the owner in chat; not yet approved. If approved, it replaces the doctrine list above (Mercy, Fear, Heresy, Prophet's faith); "misread" and "prophet" become modifiers. Open decisions are Q33–Q38 in [open-questions.md](status/open-questions.md).
+
+*Principle:* **the ending is the sum of the campaign.** What the player built over the whole game (strong believers, bonds, faith) is what faces the Sea Warden. Nothing is decided by one choice at the end.
+
+**1. The Last Tide** (working name, Q33). Facing the Sea Warden **always consumes all of the god's power, win or lose**: it is the price of breaking the outermost layer of the seal (Lore Bible §5c, the last 10%).
+- The player does not choose *whether* to spend, only **how**: **Revive** a believer who fell in this battle, **Descent** (the avatar body, S3b), shield the ship, calm the storm.
+- The battle runs in **phases with choices**. The NPCs act with free will: one panics, one sacrifices themselves for another. The same power can end differently.
+- The Sea Warden is as strong as the great powers of the mainland. This sets the power scale for the next version. Its strength is **never shown as a number**, only through omens: wrecked boats, the hermit's stories, the size of the storm.
+- **Why the next version starts weak:** the god pours out everything, and only a spark of it leaves with the survivors (D15). Tides return: the god regrows from that spark.
+
+**2. Three forces face the Warden:**
+| Force | Built by |
+|---|---|
+| **The god's power** | Faith Points (the pool is capped by Seal Integrity) and the miracles unlocked |
+| **The believers' strength** | Skills, tools, the ship's quality |
+| **The strength of their faith** | Devotion: miracles on true believers cost less and work better. **Fear-based faith breaks under pressure** |
+
+**3. Two ending layers:**
+- **Who survives:** how many believers escape, from the three forces and the player's choices in the Last Tide.
+- **What faith they carry:** a **doctrine** with two modifiers: **fidelity** (carried true, or misread) and **centre** (the god, or the prophet). The doctrine is read from the **ledger of the god's acts** (section 6).
+
+**4. Doctrines, named after the part of the sea's authority the believers worship** (D22). Names describe authority, not morality ("evil" is not a canon fact, Lore Bible §4c), and each can be practised gently or harshly. The list is Q34.
+| Doctrine | The god's authority they worship | Built mostly by |
+|---|---|---|
+| **The Deep** | The sea that takes its due: tribute and sacrifice | Accepting sacrifice-style offerings |
+| **The Storm** | The sea's force and judgement | Punishing, cursing, striking wrongdoers |
+| **The Tide** | Rhythm, give and return, kept oaths | Trading miracles for vows, and keeping the god's word |
+| **The Drowned** | Keeper of the dead: no one lost at sea is gone | Teaching dreams, honouring the dead, Revive |
+| **The Current** | The sea that tests sailors and makes them strong | Sending trials that believers accept (section 5) |
+| **The Horizon** | What lies beyond: seeking and questioning, even questioning gods | Restraint: refusing worship and power, truthful signs. Its believers also question the god. **Risk:** the hardest doctrine to make fun (low power, high freedom); keep it rare and hidden, and design its next-version play before promising it |
+
+**5. Supporting systems** (each to be labelled MVP or later, D55; Q36):
+- **Power is stored in people.** The god grows believers; it does not hoard Faith Points. FP spent on growth walks into the final battle. **Unanswered prayers cost faith**, so sitting on FP has a price.
+- **NPC growth:** about 4 rule-based **skill lines** (combat, survival and support, crafting, seafaring), perhaps a fifth, **Seer** (reading signs). Growth comes from doing things, from blessings, and from **teaching dreams**: the god passes on skills of the drowned sailors and shipwrights inside it (D21, D28). The island gives almost nothing, so growth is hard.
+- **Bonds:** the existing trust, affection and fear values (doc 04 §1) get effects. Bonded comrades fight better side by side and panic less; hostile pairs abandon each other. Bonds are **earned**: the crew starts divided (owner and thralls, Northmen and the Church of the One, Bersi).
+- **Communication improves, but never becomes plain speech** (D4 unchanged): wider **reach** (a chosen believer, time and place), richer **signs** (dream scenes, shared dreams), a **sacred dialect** (believers remember what past signs meant, so devoted believers read known signs well while new messages stay ambiguous), and **divination** (believers invent yes/no rituals the god can answer). Whether a local model can keep a sacred dialect must be tested (Q38).
+- **Trials (the Current):** signalled in advance; a believer can sense and accept them. Accepted trials give more growth; forced ones damage faith. They cause injury, exhaustion and setbacks that heal, not death.
+- **Death is rare and meaningful:** it comes from big story moments or from clearly overdoing it, not from routine play.
+- **Revive:** only in the final battle, only for someone who fell in it, at great cost. The revived person comes back changed: they carry something of the drowned (D28). Rules in Q37.
+- **The prophet** (Act 2): the believer with the highest faith who passes a story beat can be anointed (God's Shop, "chosen prophet"). The prophet receives **clearer dreams**, never the god's words, and passes them on as tasks, with free will to soften, refuse or add their own wishes. Rules in Q37.
+
+**6. The ledger of the god's acts.** Every intervention is logged and tagged (gift, punishment, sacrifice accepted, oath kept, trial sent, and so on). The doctrine, fidelity and centre are read from this ledger. The Story Director and the chronicle use the same ledger (doc 04 §3).
+
+**7. Risks this design answers:**
+| Risk | Answer |
+|---|---|
+| Hoarding Faith Points for the end | The FP pool is capped by the seal; power is stored in people; unanswered prayers cost faith |
+| Cruelty as the best strategy | Sacrifice kills or breaks the people who must fight; fear-based faith breaks in the final battle |
+| The ending as a maths check | Warden strength shown only through omens; phases with choices; NPCs act with free will |
+| Revive cheapens death | Final battle only, great cost, the revived come back changed |
+| Too many systems to build | Design all, label MVP or later, build the core loop first (D55) |
+
 **Design implications (to define in requirements):**
 - **Escape is a progression path:** gather resources, learn shipbuilding or navigation, cooperate, and survive the sea.
 - **The island resists escape:** storms, a sea beast, and whatever force sealed the god (the main antagonist).

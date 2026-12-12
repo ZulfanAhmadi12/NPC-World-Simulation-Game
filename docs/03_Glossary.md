@@ -52,6 +52,13 @@
 | **Win condition / Loss condition** | What makes the player succeed or fail. Win: at least one believer escapes the island |
 | **Ending** | The final outcome. In this game, graded by how many believers escape and what doctrine they carry |
 | **Progression** | How the player's abilities grow over time. Here: Faith Points × Seal Integrity |
+| **Doctrine** | [PROPOSAL] The kind of faith the survivors carry off the island, named after the part of the sea's authority they worship (the Deep, the Storm, the Tide, the Drowned, the Current, the Horizon). Read from the ledger of the god's acts. See scope §1b |
+| **Fidelity** | [PROPOSAL] An ending modifier: whether the doctrine is carried true or misread |
+| **Centre** | [PROPOSAL] An ending modifier: whether the faith centres on the god or on the prophet |
+| **The Last Tide** | [PROPOSAL, working name] The final battle against the Sea Warden. It consumes all of the god's power, win or lose; the player chooses how to spend it |
+| **Skill line** | [PROPOSAL] One rule-based skill an NPC can grow in (combat, survival and support, crafting, seafaring, perhaps Seer) |
+| **Bond** | [PROPOSAL] The effect of trust, affection and fear between two NPCs on survival and the final battle. Earned, not given |
+| **Ledger of the god's acts** | [PROPOSAL] The tagged log of every intervention. Doctrine, the Story Director and the chronicle read from it |
 | **NPC (Non-Player Character)** | Any character not controlled by the player. Here, all people in the world |
 | **Non-agent entity** | Anything in the world without an AI agent: resources, crops, animals, items. Runs on simple rules |
 | **Spawning / regrowth** | How non-agent entities appear or come back (e.g., animal populations breeding, trees regrowing) |
@@ -76,6 +83,13 @@
 | **Foresight** | [PROPOSAL] The god's sense of what is coming: weather, storms, seasons, tides. Lets the player plan ahead |
 | **Scheduled intervention** | [PROPOSAL] An intervention the player queues ahead of time; it costs Faith Points when it fires |
 | **Settlement overview** | [PROPOSAL] A UI view of the survivors' shared stocks and needs (food days, fuel, water, shelter, warmth, health, morale) |
+| **Revive** | [PROPOSAL] A miracle usable only in the final battle, on someone who fell in it, at great cost. The revived come back changed |
+| **Descent** | [PROPOSAL] The god takes on an avatar body for a limited time (the avatar in S3b), used in the final battle |
+| **Teaching dream** | [PROPOSAL] A dream in which the god passes on skills of the drowned inside it (D21, D28) |
+| **Sacred dialect** | [PROPOSAL] The shared meaning of signs that grows between the god and its believers as they remember what past signs meant |
+| **Divination** | [PROPOSAL] A yes/no ritual the believers invent, which the god can answer with a sign |
+| **Prophet** | [PROPOSAL] A believer anointed by the god (Act 2) who receives clearer dreams, never the god's words, and passes them on as tasks |
+| **Trial** | [PROPOSAL] A hardship the god sends to make a believer stronger; signalled in advance, can be accepted; causes injury or setbacks, not death |
 
 ---
 

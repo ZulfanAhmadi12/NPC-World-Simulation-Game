@@ -112,6 +112,8 @@ Owner's idea, decided 2026-12-11 (D30). This is the **top hidden truth**. It is 
 | 3 | **The Truth** | 60 → 20% | The sealer's identity is revealed (through inscriptions, the hermit, and the god's memories). A rival faith forms around a relic. Schism, maybe bloodshed |
 | 4 | **The Crossing** | 20 → 0% | Shipbuilding. The Sea Warden. Who goes, who stays, who dies. Escape → doctrine ending |
 
+*Note 2026-12-12 [PROPOSAL]:* Act 4's climax is drafted as **the Last Tide** (working name): facing the Sea Warden consumes all of the god's power, and the ending is the sum of the campaign (doctrine × fidelity × centre × survivors). See [scope §1b, Ending design](00_Scope_Draft.md).
+
 The authored skeleton covers acts, fixed truths, and remnant locations. **The AI Story Director decides how, when, and by whom** each event happens, based on real simulation events and the player's choices.
 
 ---
